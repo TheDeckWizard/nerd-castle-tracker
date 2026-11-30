@@ -12,3 +12,10 @@
 .export{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
 .notice{background:#2f3156;color:#ecebff;border-radius:12px;padding:10px 12px;margin:10px 0;font-size:13px}
 @media(max-width:520px){.rec img{width:36px;height:50px}}
+
+details.split{background:var(--card);border-radius:16px;padding:12px 14px;margin:16px 0}
+details.split>summary{cursor:pointer;font-weight:700;font-size:1.1rem;list-style:none}
+details.split>summary::-webkit-details-marker{display:none}
+details.split>summary::before{content:"▸ ";color:var(--ac,#8b8cff)}
+details.split[open]>summary::before{content:"▾ "}
+h3.subhead{font-size:1rem;margin:16px 0 8px;color:var(--tx)}

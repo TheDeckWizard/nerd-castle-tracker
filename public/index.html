@@ -38,7 +38,7 @@
 
   <section id="builder" class="builder">
     <h2>Deck builder</h2>
-    <p class="muted">Pick a commander, a target bracket, and a build mode. The builder will not raise the deck above the bracket you choose, as far as this first version can tell (it skips the Power 9 and flags that game-changer filtering is still limited). Commander legality is respected by color identity.</p>
+    <p class="muted">Pick a commander, a target bracket, and a build mode. The builder will not raise the deck above the bracket you choose. It uses the official Game Changer list from our cached Scryfall data, plus the same mass-land-denial and extra-turn rules as our testing. Power 9 cards are always left out. If the commander you pick is already above that bracket, you’ll be asked to choose a higher one. Commander legality is respected by color identity.</p>
     <p>
       <label>Commander <input id="cmdr" class="search" placeholder="Start typing a legendary creature" autocomplete="off"></label>
     </p>
