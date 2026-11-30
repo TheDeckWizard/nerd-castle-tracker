@@ -1,6 +1,6 @@
 {
  "name": "Nerd Castle Deck Tracker",
- "short_name": "Deck Tracker",
+ "short_name": "Nerd Castle",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
