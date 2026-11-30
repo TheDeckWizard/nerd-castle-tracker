@@ -1,17 +1,17 @@
 /* Card analytics extras on top of the tracker stylesheet */
 .hero-ana{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin:8px 0 16px}
-.hero-ana .mark{width:72px;height:72px;border-radius:16px;object-fit:cover;flex:none;background:#241c5c}
+.hero-ana .mark{width:72px;height:72px;border-radius:50%;object-fit:cover;flex:none;background:#00061e;box-shadow:0 0 0 1.5px rgba(200,136,72,.75)}
 .lists{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px;margin:12px 0}
 .listcard{background:var(--card);border-radius:12px;padding:12px;min-width:0}
 .listcard h3{margin:0 0 8px;font-size:15px}
 .listcard ol{list-style:none;margin:0;padding:0;counter-reset:n}
-.listcard li{counter-increment:n;display:flex;gap:8px;align-items:baseline;padding:4px 0;border-bottom:1px solid #2a2b4a;font-size:13px}
+.listcard li{counter-increment:n;display:flex;gap:8px;align-items:baseline;padding:4px 0;border-bottom:1px solid var(--line);font-size:13px}
 .listcard li:last-child{border-bottom:0}
 .listcard li:before{content:counter(n);color:var(--mu);width:18px;flex:none;text-align:right}
 .listcard a{flex:1;min-width:0;color:var(--tx);text-decoration:none;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .listcard em{font-style:normal;color:var(--gold);flex:none}
 .src{font-size:12px;color:var(--mu);margin:16px 0}
-.search{width:100%;padding:10px 12px;border-radius:10px;border:1px solid #33355c;background:var(--card);color:var(--tx);font-size:16px}
+.search{width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--tx);font-size:16px}
 .results{margin-top:8px}
 .results a{display:flex;justify-content:space-between;gap:8px;padding:6px 8px;border-radius:8px;color:var(--tx);text-decoration:none}
 .results a:hover{background:var(--card)}
@@ -20,3 +20,4 @@
   .hero-ana .mark{width:56px;height:56px}
   .lists{grid-template-columns:1fr}
 }
+.listcard{border:1px solid var(--line)}
