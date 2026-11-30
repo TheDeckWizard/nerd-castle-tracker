@@ -14,6 +14,13 @@
     loadCat._ing = fetch('catalog.json').then(r=>r.json()).then(d=>{CAT=d; return d;});
     return loadCat._ing;
   }
+  let LANDC=null;
+  function loadLandColors(){
+    if(LANDC||loadLandColors._ing) return loadLandColors._ing;
+    loadLandColors._ing = fetch('land-colors.json').then(r=>r.json()).then(d=>{LANDC=(d&&d.lands)||{}; return LANDC;})
+      .catch(()=>{LANDC=null; return null;});
+    return loadLandColors._ing;
+  }
   function loadFlags(){
     if(FLAGS||loadFlags._ing) return loadFlags._ing;
     loadFlags._ing = fetch('bracket-flags.json').then(r=>r.json()).then(d=>{FLAGS=d; return d;})
@@ -24,7 +31,11 @@
   const cardList=(title,rows,fmt)=>{
     if(!rows||!rows.length) return `<article class="listcard"><h3>${esc(title)}</h3><p class="muted">No rows yet.</p></article>`;
     const href = r => 'https://scryfall.com/search?q='+encodeURIComponent('!"'+(r.n||'')+'"');
-    return `<article class="listcard"><h3>${esc(title)}</h3><ol>${rows.slice(0,10).map(r=>`<li><a href="${href(r)}" target="_blank" rel="noopener">${esc(r.n)}</a><em>${fmt(r)}</em></li>`).join('')}</ol></article>`;
+    return `<article class="listcard"><h3>${esc(title)}</h3><ol>${rows.slice(0,10).map(r=>`<li>${r.decks!=null&&r.wins!=null&&!r.typ?`<span>${esc(r.n)}</span>`:`<a href="${href(r)}" target="_blank" rel="noopener">${esc(r.n)}</a>`}<em>${fmt(r)}</em></li>`).join('')}</ol></article>`;
+  };
+  const deckList=(title,rows)=>{
+    if(!rows||!rows.length) return `<article class="listcard"><h3>${esc(title)}</h3><p class="muted">No rows yet.</p></article>`;
+    return `<article class="listcard"><h3>${esc(title)}</h3><ol>${rows.slice(0,10).map(r=>`<li><span>${esc(r.n)}<small class="muted"> ${esc(r.typ||'')} · B${esc(r.bracket)} · ${esc(r.ci||'')}</small></span><em>${r.wr}% · ${(r.games||0).toLocaleString()} games</em></li>`).join('')}</ol></article>`;
   };
   const wr = r => r.wr!=null ? `${r.wr}% · ${r.games} games` : `${r.games||0} games`;
 
@@ -49,7 +60,27 @@
         ${cardList('Most often cast', Lst.most_casts, r=>(r.casts||0).toLocaleString())}
         ${cardList('Weekly impact risers', Lst.weekly_up, r=>pct(r.delta)+' pts')}
         ${cardList('Weekly impact fallers', Lst.weekly_down, r=>pct(r.delta)+' pts')}
+        ${cardList('Priciest tested cards', Lst.priciest, r=>usd(r.price))}
+        ${cardList('Price risers', Lst.price_up, r=>pct(r.pct)+'% · '+usd(r.price))}
+        ${cardList('Price fallers', Lst.price_down, r=>pct(r.pct)+'% · '+usd(r.price))}
       </div>
+      <p class="muted">${L.price_base?('Price risers and fallers compare Card Kingdom prices with '+esc(String(L.price_base).slice(0,10))+'.'):'Price risers and fallers appear once a week-old price snapshot exists.'}</p>
+      <details class="split" open>
+        <summary>Top decks from all our testing</summary>
+        <p class="muted">${esc(L.deck_rule||'')}</p>
+        <div class="lists">
+          ${deckList('Most tested decks', Lst.decks_games)}
+          ${deckList('Highest win rate', Lst.decks_wr)}
+        </div>
+        <h3 class="subhead">By bracket</h3>
+        <div class="lists">${Object.keys(Lst.decks_by_bracket||{}).sort((a,b)=>parseFloat(a)-parseFloat(b)).map(b=>deckList('Bracket '+b, Lst.decks_by_bracket[b])).join('')||'<p class="muted">No bracket splits yet.</p>'}</div>
+        <h3 class="subhead">By color identity</h3>
+        <div class="lists">
+          ${cardList('Color identities by win rate', Lst.color_identity, r=>`${r.wr}% · ${r.decks} decks · ${(r.games||0).toLocaleString()} games`)}
+          ${cardList('Most tested color identities', Lst.color_identity_games, r=>`${(r.games||0).toLocaleString()} games · ${r.decks} decks`)}
+          ${Object.keys(Lst.decks_by_ci||{}).map(ci=>deckList('Best '+ci+' decks', Lst.decks_by_ci[ci])).join('')}
+        </div>
+      </details>
       <details class="split" open>
         <summary>Top cards by category</summary>
         <p class="muted">Highest-impact baseline cards in each role we already tag on the tracker (30+ games). Timeouts and crashes are excluded.</p>
@@ -91,14 +122,39 @@
   };
 
   // catalog: [name, type, cmc, colors, legal, usd, ck, owned, p9, decks, games, casts, impact, value, card_idx, shard, pos, id, tags]
-  const isCmdr = c => /legendary/i.test(c[1]||'') && /creature|planeswalker/i.test(c[1]||'');
+  const isCmdr = c => c[4]!==0 && /legendary/i.test(c[1]||'') && /creature/i.test(String(c[1]||'').split('//')[0]);
   const ident = c => String(c[3]||'');
   const price = c => c[6]!=null?c[6]:c[5];
   const legal = c => c[4]!==0;
+  // Color identity: every color of the card must be in the commander's identity.
+  // A colorless commander ('') only allows colorless cards.
   const within = (cardId, cmdrId) => {
-    if(!cmdrId) return true;
-    for(const ch of cardId){ if(cmdrId.indexOf(ch)<0) return false; }
+    cmdrId = cmdrId||'';
+    for(const ch of (cardId||'')){ if(cmdrId.indexOf(ch)<0) return false; }
     return true;
+  };
+  // Item 43 (2026-11-30): a land may not produce or fetch a color outside the
+  // commander's identity. Uses land-colors.json [produces, fetches, flag].
+  // 'cmdr' (Command Tower style) and 'self' (Reflecting Pool style) only make
+  // colors already in the deck; 'any' lands are only allowed in 5-color decks.
+  // A land with no color data is left out rather than guessed.
+  const landOK = (name, cmdrId) => {
+    if(!LANDC) return false;
+    const info = LANDC[name]; if(!info) return false;
+    cmdrId = cmdrId||'';
+    const [prod, fetch, flag] = info;
+    if(flag==='cmdr' || flag==='self') return within(fetch||'', cmdrId);
+    if(flag==='any') return ['W','U','B','R','G'].every(ch=>cmdrId.indexOf(ch)>=0);
+    return within(prod||'', cmdrId) && within(fetch||'', cmdrId);
+  };
+  // Land counts (Nerd Castle build rule): mono 35, two colors 35 with 14+ basics,
+  // three colors 38 with 15+ basics, four or five colors 40 with 20+ basics.
+  const landPlan = id => {
+    const n=(id||'').length;
+    if(n<=1) return {lands:35, basics:20};  // builder rule: mono/colorless keep 20+ basics
+    if(n===2) return {lands:35, basics:14};
+    if(n===3) return {lands:38, basics:15};
+    return {lands:40, basics:20};
   };
 
   function rulesFor(br){
@@ -185,7 +241,8 @@
       $('#recs').innerHTML='<div class="notice">Paste a collection list, or pick another mode.</div>';
       return;
     }
-    Promise.all([loadCat(), loadFlags()]).then(([cat])=>{
+    Promise.all([loadCat(), loadFlags(), loadLandColors()]).then(([cat])=>{
+      if(!LANDC){ $('#recs').innerHTML='<div class="notice">Land color data did not load, so the builder cannot check lands against the commander\'s colors. Try again after the next refresh.</div>'; window.LAST_LIST=null; return; }
       const cap=rulesFor(br);
       const cmdrFlags=classifyName(commander.name);
       if(wouldRaise(cmdrFlags, {gc:0}, cap)){
@@ -195,84 +252,112 @@
         window.LAST_LIST=null;
         return;
       }
+      const cid=commander.id||'';
       const st=statsByName();
       const pool=[];
-      let skipped={gc:0, mld:0, xt:0, p9:0, other:0};
+      let skipped={gc:0, mld:0, xt:0, p9:0, other:0, land:0};
       for(const c of cat){
         const name=c[0]; if(!name) continue;
         if(name.toLowerCase()===commander.name.toLowerCase()) continue;
         if(c[8] || P9.has(name.toLowerCase())){ skipped.p9++; continue; }
         if(!legal(c)) continue;
-        if(!within(ident(c), commander.id)) continue;
+        if(!within(ident(c), cid)) continue;
+        const isLand=/\bland\b/i.test(String(c[1]||'').split('//')[0]);  // front face; spell//land MDFCs count as spells
+        if(/basic/i.test(c[1]||'') && isLand) continue;  // basics are added below by color
+        if(isLand && !landOK(name, cid)){ skipped.land++; continue; }
         const flags=classifyName(name);
-        // Pre-filter hard exclusions (MLD/XT/P9 and GC when cap is 0). Soft GC cap is applied while picking.
         if(flags.mld && !cap.mld){ skipped.mld++; continue; }
         if(flags.xt && !cap.xt){ skipped.xt++; continue; }
         if(flags.gc && cap.gc===0){ skipped.gc++; continue; }
         const s=st[name.toLowerCase()]||{};
+        const games=s.games!=null?s.games:c[10];
         const rec={
           n:name, type:c[1], cmc:c[2], id:ident(c),
           price:price(c), i:c[14],
           impact:s.impact!=null?s.impact:c[12],
           value:s.value!=null?s.value:c[13],
-          games:s.games!=null?s.games:c[10],
-          decks:s.decks!=null?s.decks:c[9],
+          games, decks:s.decks!=null?s.decks:c[9],
           tested:c[14]!=null || (c[10]||0)>0,
+          tagged:(c[18]||[]).length>0,
           inColl:collection.has(name.toLowerCase()),
+          land:isLand,
           flags
         };
-        if(mode==='collection' && !rec.inColl && !/land/i.test(rec.type||'')) continue;
+        if(mode==='collection' && !rec.inColl) continue;
         pool.push(rec);
       }
+      // Ranking tiers: 0 = tested with positive impact, 1 = not enough data yet,
+      // 2 = tested with negative impact (known underperformer, only as a last resort).
+      const tier = r => (r.impact!=null && (r.games||0)>=30) ? (r.impact>0?0:2) : 1;
+      const cents = r => Math.max(r.price||0, 25);
       pool.sort((a,b)=>{
+        const ta=tier(a), tb=tier(b);
+        if(ta!==tb) return ta-tb;
         if(mode==='price'){
-          const va=a.value!=null?a.value:-99, vb=b.value!=null?b.value:-99;
-          if(vb!==va) return vb-va;
-          return (a.price||9e9)-(b.price||9e9);
+          if(ta===0){
+            const va=a.value!=null?a.value:a.impact/(cents(a)/100), vb=b.value!=null?b.value:b.impact/(cents(b)/100);
+            if(vb!==va) return vb-va;
+          }
+          if(a.tagged!==b.tagged) return a.tagged?-1:1;
+          if((a.price||9e9)!==(b.price||9e9)) return (a.price||9e9)-(b.price||9e9);
+          return (b.decks||0)-(a.decks||0);
         }
-        if(mode==='collection'){
-          if(a.inColl!==b.inColl) return a.inColl?-1:1;
-        }
-        const ia=a.impact!=null?a.impact:-99, ib=b.impact!=null?b.impact:-99;
-        if(ib!==ia) return ib-ia;
-        return (b.decks||0)-(a.decks||0);
+        if(ta===0 || ta===2){ if(b.impact!==a.impact) return b.impact-a.impact; }
+        if((b.decks||0)!==(a.decks||0)) return (b.decks||0)-(a.decks||0);
+        if(a.tagged!==b.tagged) return a.tagged?-1:1;
+        return (a.price||9e9)-(b.price||9e9);
       });
       const lands=[], spells=[];
-      for(const r of pool){
-        if(/land/i.test(r.type||'')) lands.push(r); else spells.push(r);
-      }
+      for(const r of pool){ (r.land?lands:spells).push(r); }
+      const plan=landPlan(cid);
       const picks=[], used=new Set();
       const acc={gc: cmdrFlags.gc?1:0, mld:0, xt:0};
       function take(list, n){
+        let got=0;
         for(const r of list){
-          if(picks.length>=n) break;
+          if(got>=n) break;
           const k=r.n.toLowerCase(); if(used.has(k)) continue;
           const why=wouldRaise(r.flags||{}, acc, cap);
           if(why){ if((r.flags||{}).gc) skipped.gc++; continue; }
-          used.add(k); picks.push(r);
+          used.add(k); picks.push(r); got++;
           if(r.flags&&r.flags.gc) acc.gc++;
           if(r.flags&&r.flags.mld) acc.mld++;
           if(r.flags&&r.flags.xt) acc.xt++;
         }
+        return got;
       }
-      take(spells, 63);
-      take(lands, 99);
+      const nSpells=99-plan.lands;
+      take(spells, nSpells);
+      // Nonbasic lands: lands have no cast impact, so they are ranked by how many of
+      // our tested decks run them (10+ decks), most-played first. Untested lands are
+      // left to basics. At most 5 lands that only make colorless mana. In "Best for
+      // the price" lands over $20 are skipped.
+      const LC2=LANDC||{};
+      let cl=0;
+      const landPool=lands.filter(r=>(r.decks||0)>=10 && !(mode==='price' && (r.price||0)>2000))
+        .sort((a,b)=>(b.decks||0)-(a.decks||0))
+        .filter(r=>{ const i=LC2[r.n]||['','','']; const colorless=!i[0]&&!i[1]&&!i[2]; if(colorless){ if(cl>=5) return false; cl++; } return true; });
+      take(landPool, plan.lands-plan.basics);
       const basicMap={W:'Plains',U:'Island',B:'Swamp',R:'Mountain',G:'Forest'};
-      const basics= commander.id ? commander.id.split('').map(ch=>basicMap[ch]).filter(Boolean) : BASICS.slice();
+      const basics = cid ? cid.split('').map(ch=>basicMap[ch]).filter(Boolean) : ['Wastes'];
       let bi=0;
-      while(picks.length<99 && basics.length){
+      const landTarget = (99-picks.length) - Math.max(0, nSpells - picks.filter(p=>!p.land).length);
+      let nb=0;
+      while(picks.length<99 && basics.length && nb<landTarget){
+        nb++;
         const n=basics[bi%basics.length];
-        picks.push({n, type:'Basic Land', price:0, tested:false, impact:null, value:null, i:null, basic:true});
+        picks.push({n, type:'Basic Land', price:0, tested:false, impact:null, value:null, i:null, basic:true, land:true});
         bi++;
       }
+      skipped.short = 99-picks.length;
       window.LAST_LIST={commander:commander.name, bracket:br, mode, picks, acc, skipped, cap};
       renderRecs(picks, br, acc, skipped, cap);
     });
   }
 
   function renderRecs(picks, br, acc, skipped, cap){
-    const spell=picks.filter(p=>!/land/i.test(p.type||'') && !p.basic);
-    const land=picks.filter(p=>/land/i.test(p.type||'')||p.basic);
+    const spell=picks.filter(p=>!p.land && !p.basic);
+    const land=picks.filter(p=>p.land||p.basic);
     const img=n=>'https://api.scryfall.com/cards/named?format=image&version=small&exact='+encodeURIComponent(n);
     const badge=r=>{
       const f=r.flags||{};
@@ -295,10 +380,12 @@
     if(skipped.mld) skipBits.push(skipped.mld+' mass-land-denial cards');
     if(skipped.xt) skipBits.push(skipped.xt+' extra-turn cards');
     if(skipped.p9) skipBits.push(skipped.p9+' Power 9');
+    const shortLine=skipped.short>0?` Only ${99-skipped.short} cards fit from your collection with these rules; the list is ${skipped.short} cards short of 100. Add more cards to your paste or pick another mode.`:'';
+    const landLine=skipped.land?` ${skipped.land} lands were left out because they can make or fetch a color outside ${esc(commander.name)}'s color identity.`:'';
     const skipLine=skipBits.length?` Left out to stay in Bracket ${br}: ${skipBits.join(', ')}.`:'';
     const usedLine=`This list uses ${acc.gc} game changer${acc.gc===1?'':'s'}${acc.mld?`, ${acc.mld} mass-land-denial cards`:''}${acc.xt?`, ${acc.xt} extra-turn cards`:''} (Bracket ${br} allows ${cap.gc===0?'none':('up to '+cap.gc)}${cap.mld?'':'; no mass land denial'}${cap.xt?'':'; no extra turns'}).`;
     $('#recs').innerHTML = `<h3>The Deck Wizard recommendations</h3>
-      <p class="muted">${esc(commander.name)} · Bracket ${br} · ${picks.length} cards including the commander you picked (shown in the export). ${spell.length} non-lands, ${land.length} lands. ${usedLine}${skipLine} The builder will not raise a list above the bracket you chose.</p>
+      <p class="muted">${esc(commander.name)} · Bracket ${br} · ${picks.length} cards including the commander you picked (shown in the export). ${spell.length} non-lands, ${land.length} lands. ${usedLine}${skipLine} The builder will not raise a list above the bracket you chose.${landLine} Cards with a negative tested impact are only used if nothing better fits.${shortLine}</p>
       ${picks.slice(0,40).map(row).join('')}
       ${picks.length>40?`<p class="muted">Showing the first 40 of ${picks.length}. The full list is in the .txt export.</p>`:''}`;
   }
