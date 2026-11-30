@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Deck Wizard — Nerd Castle</title>
+<meta name="theme-color" content="#0f1020">
+<meta name="description" content="Public Deck Wizard recommendations, top lists, and a commander deck builder from Nerd Castle playtest data.">
+<link rel="icon" href="../nerd_castle_icon.png">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style-public.css">
+<link rel="stylesheet" href="../analytics/style-analytics.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <img class="logo" src="../nerd_castle_icon.png" width="40" height="40" alt="Nerd Castle">
+    <div class="brand-txt">
+      <h1>The Deck Wizard</h1>
+      <p class="tagline">Nerd Castle</p>
+      <small>Public recommendations and deck builder</small>
+    </div>
+  </div>
+  <nav>
+    <a href="#lists">Top lists</a>
+    <a href="#builder">Deck builder</a>
+    <a href="../analytics/">Card analytics</a>
+    <a href="../">Testing tracker</a>
+  </nav>
+</header>
+<main>
+  <div class="hero-pub">
+    <img class="banner" src="deck-wizard-recommendations.png" alt="The Deck Wizard recommendations">
+    <p class="muted">Recommendations are built from Nerd Castle baseline playtest data (timeouts and crashes excluded; upgrade tests stay in their own lane) and the prices already used on the tracker. This is a first public version. Sign-in and saved collections are not on yet — if you use “From collection,” the list stays in your browser only and is never mixed with Josh’s ManaBox or My Active Decks. The domain the-deck-wizard.com is reserved and is not pointed here yet.</p>
+  </div>
+
+  <section id="lists"></section>
+
+  <section id="builder" class="builder">
+    <h2>Deck builder</h2>
+    <p class="muted">Pick a commander, a target bracket, and a build mode. The builder will not raise the deck above the bracket you choose, as far as this first version can tell (it skips the Power 9 and flags that game-changer filtering is still limited). Commander legality is respected by color identity.</p>
+    <p>
+      <label>Commander <input id="cmdr" class="search" placeholder="Start typing a legendary creature" autocomplete="off"></label>
+    </p>
+    <div id="cmdr-sugg" class="results"></div>
+    <p>
+      <label>Target bracket
+        <select id="br">
+          <option value="2">Bracket 2</option>
+          <option value="3">Bracket 3</option>
+          <option value="4">Bracket 4</option>
+          <option value="5">Bracket 5 (cEDH-ish)</option>
+        </select>
+      </label>
+    </p>
+    <div class="modes" id="modes">
+      <button type="button" class="mode on" data-mode="best">Best possible</button>
+      <button type="button" class="mode" data-mode="price">Best for the price</button>
+      <button type="button" class="mode" data-mode="collection">From collection</button>
+    </div>
+    <div id="coll-box" hidden>
+      <p class="muted">Paste a .txt or CSV list (one card per line, or a ManaBox-style Name column). This stays in your browser. It is not uploaded to the server and is not used as anyone else’s collection.</p>
+      <textarea id="coll" placeholder="1 Sol Ring&#10;1 Arcane Signet&#10;…"></textarea>
+    </div>
+    <p><button type="button" class="btn" id="build">Build list</button></p>
+    <div class="notice">The Deck Wizard recommendations below show our supporting stats when we have them, or <b>not tested yet</b> when we don’t. We won’t invent numbers.</div>
+    <div id="recs"></div>
+    <div class="export">
+      <button type="button" class="btn sec" id="txt">Export .txt</button>
+      <a class="btn sec" href="https://www.cardkingdom.com/" target="_blank" rel="noopener">Card Kingdom (official site)</a>
+    </div>
+    <p class="muted">Export is a plain .txt list you can import with Card Kingdom’s official list or buy tools. This page does not scrape Card Kingdom. Saving a builder list into the planned testing line (its own key, 1,000-game baseline, never My Active Decks) is not wired yet and is left for the next window.</p>
+  </section>
+  <p class="src">Nerd Castle · The Deck Wizard · first public version · <a href="../">testing tracker</a> · <a href="../analytics/">card analytics</a></p>
+</main>
+<footer class="site-foot">
+  <img class="logo sm" src="../nerd_castle_icon.png" width="28" height="28" alt="">
+  <div><b>Nerd Castle</b> · The Deck Wizard
+    <div class="muted">Public page · login and the-deck-wizard.com are not live yet</div>
+  </div>
+</footer>
+<script src="public.js"></script>
+</body>
+</html>
