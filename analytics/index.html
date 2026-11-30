@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Nerd Castle — Card Analytics</title>
+<meta name="theme-color" content="#0f1020">
+<meta name="apple-mobile-web-app-title" content="Nerd Castle">
+<link rel="icon" href="../nerd_castle_icon.png">
+<link rel="apple-touch-icon" href="../icon-180.png">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style-analytics.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <img class="logo" src="../nerd_castle_icon.png" width="40" height="40" alt="Nerd Castle">
+    <div class="brand-txt">
+      <h1>Nerd Castle Card Analytics</h1>
+      <p class="tagline">The Deck Wizard</p>
+      <small id="upd">Loading…</small>
+    </div>
+  </div>
+  <nav>
+    <a href="../">Deck tracker</a>
+    <a href="../#cards">Tracker all cards</a>
+    <a href="#lists" class="on">Top lists</a>
+    <a href="#search">Search</a>
+  </nav>
+</header>
+<main id="main">
+  <div class="hero-ana">
+    <img class="mark" src="../nerd_castle_icon.png" alt="">
+    <div>
+      <h2>Every tested card, plus the rest of Magic</h2>
+      <p class="muted">Our playtest stats stay in their own lane (baseline games only; timeouts and crashes excluded). Prices come from the same Card Kingdom / Scryfall data the tracker already refreshes. Open a card for the full breakdown, or jump back to the <a href="../">deck tracker</a>.</p>
+    </div>
+  </div>
+  <section id="lists"></section>
+  <section id="search">
+    <h2>Search all cards</h2>
+    <p class="muted">Search the Scryfall catalog we already keep on this site. Tested cards link to their stats. Untested cards are marked clearly and still open a Scryfall page.</p>
+    <input class="search" id="q" type="search" placeholder="Card name, type, or tag" autocomplete="off">
+    <div class="results" id="results"></div>
+  </section>
+  <p class="src" id="src"></p>
+</main>
+<footer class="site-foot">
+  <img class="logo sm" src="../nerd_castle_icon.png" width="28" height="28" alt="">
+  <div><b>Nerd Castle</b> · The Deck Wizard
+    <div class="muted">Card analytics · <a href="../">Deck tracker</a></div>
+  </div>
+</footer>
+<script src="analytics.js"></script>
+</body>
+</html>
