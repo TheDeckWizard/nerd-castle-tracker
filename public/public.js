@@ -11,7 +11,7 @@
 
   function loadCat(){
     if(CAT||loadCat._ing) return loadCat._ing;
-    loadCat._ing = fetch('../carddb/catalog.json').then(r=>r.json()).then(d=>{CAT=d; return d;});
+    loadCat._ing = fetch('catalog.json').then(r=>r.json()).then(d=>{CAT=d; return d;});
     return loadCat._ing;
   }
   function loadFlags(){
@@ -23,7 +23,8 @@
 
   const cardList=(title,rows,fmt)=>{
     if(!rows||!rows.length) return `<article class="listcard"><h3>${esc(title)}</h3><p class="muted">No rows yet.</p></article>`;
-    return `<article class="listcard"><h3>${esc(title)}</h3><ol>${rows.slice(0,10).map(r=>`<li><a href="${r.i!=null?'../#c/'+r.i:(r.key?'../#d/'+encodeURIComponent(r.key):'../analytics/')}">${esc(r.n)}</a><em>${fmt(r)}</em></li>`).join('')}</ol></article>`;
+    const href = r => 'https://scryfall.com/search?q='+encodeURIComponent('!"'+(r.n||'')+'"');
+    return `<article class="listcard"><h3>${esc(title)}</h3><ol>${rows.slice(0,10).map(r=>`<li><a href="${href(r)}" target="_blank" rel="noopener">${esc(r.n)}</a><em>${fmt(r)}</em></li>`).join('')}</ol></article>`;
   };
   const wr = r => r.wr!=null ? `${r.wr}% · ${r.games} games` : `${r.games||0} games`;
 
@@ -52,11 +53,11 @@
       <details class="split" open>
         <summary>Top cards by category</summary>
         <p class="muted">Highest-impact baseline cards in each role we already tag on the tracker (30+ games). Timeouts and crashes are excluded.</p>
-        <div class="lists">${catBlocks||'<p class="muted">Category lists will appear on the next analytics refresh.</p>'}</div>
+        <div class="lists">${catBlocks||'<p class="muted">Category lists will appear on the next data refresh.</p>'}</div>
       </details>
       <details class="split" open>
         <summary>Our active commanders</summary>
-        <p class="muted">Current My Active Decks only. Counted baseline games; possible-modification copies, frozen lists, and pod-mate decks are left out.</p>
+        <p class="muted">Official Nerd Castle commanders only. Counted baseline games; variant copies, frozen lists, and other players' decks are left out.</p>
         <div class="lists">
           ${cardList('Most tested', Lst.commanders_games, wr)}
           ${cardList('Highest win rate (200+ games)', Lst.commanders_wr, wr)}
@@ -69,10 +70,10 @@
   }
 
   Promise.all([
-    fetch('../analytics/lists.json').then(r=>r.json()).catch(()=>null),
+    fetch('lists.json').then(r=>r.json()).catch(()=>null),
     loadFlags()
   ]).then(([L])=>{
-    if(!L){ $('#lists').innerHTML='<p class="muted">Top lists will appear once analytics lists.json is on this publish.</p>'; return; }
+    if(!L){ $('#lists').innerHTML='<p class="muted">Top lists will appear once the public data file is on this publish.</p>'; return; }
     LISTS=L; renderLists(L);
   });
 
@@ -282,8 +283,8 @@
       return bits.length?` · ${bits.join(', ')}`:'';
     };
     const row=r=>{
-      const href=r.i!=null?'../#c/'+r.i:'https://scryfall.com/search?q='+encodeURIComponent('!"'+r.n+'"');
-      const ext=r.i!=null?'':' target="_blank" rel="noopener"';
+      const href='https://scryfall.com/search?q='+encodeURIComponent('!"'+r.n+'"');
+      const ext=' target="_blank" rel="noopener"';
       const st=r.tested && r.impact!=null ? `impact ${pct(r.impact)} pts · ${r.games||'?'} games` : 'not tested yet';
       return `<div class="rec"><img loading="lazy" src="${img(r.n)}" alt="">
         <div class="body"><a href="${href}"${ext}><b>${esc(r.n)}</b></a>
