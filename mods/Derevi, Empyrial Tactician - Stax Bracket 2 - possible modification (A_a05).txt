@@ -1,0 +1,96 @@
+// Possible modification of: Derevi, Empyrial Tactician - Stax Bracket 2 (My Active Decks)
+// Test key: A_a05@i003   generated 2026-12-02T15:27:09-0500
+// Accepted swap: OUT Talisman of Unity / IN Azorius Signet  (+5.0 pts over A_a05, 95% CI +0.6 to +9.3, 275 games)
+// Status: testing  pass 2  candidates tested 3
+
+// Commander
+1 Derevi, Empyrial Tactician
+
+// Deck
+1 Agent of Treachery
+1 Arcane Signet
+1 Archon of Emeria
+1 Aura of Silence
+1 Avacyn's Pilgrim
+1 Aven Mindcensor
+1 Beast Within
+1 Birds of Paradise
+1 Blatant Thievery
+1 Bloom Tender
+1 Boseiju, Who Endures
+1 Bountiful Promenade
+1 Breeding Pool
+1 Bribery
+1 Cavern of Souls
+1 Collector Ouphe
+1 Command Tower
+1 Counterspell
+1 Deafening Silence
+1 Delighted Halfling
+1 Dovin's Veto
+1 Dryad Arbor
+1 Eidolon of Rhetoric
+1 Eiganjo, Seat of the Empire
+1 Eladamri's Call
+1 Esper Sentinel
+1 Eternal Witness
+1 Ethersworn Canonist
+1 Fellwar Stone
+1 Finale of Devastation
+1 Flooded Strand
+5 Forest
+1 Gaddock Teeg
+1 Ghostly Prison
+1 Gilded Drake
+1 Glowrider
+1 Green Sun's Zenith
+1 Hallowed Fountain
+1 Heroic Intervention
+1 Idyllic Tutor
+5 Island
+1 Kataki, War's Wage
+1 Lavinia, Azorius Renegade
+1 Lightning Greaves
+1 Linvala, Keeper of Silence
+1 Mana Drain
+1 Maze of Ith
+1 Minamo, School at Water's Edge
+1 Misty Rainforest
+1 Mystic Remora
+1 Nature's Lore
+1 Noble Hierarch
+1 Opposition
+1 Otawara, Soaring City
+1 Path to Exile
+5 Plains
+1 Propaganda
+1 Ranger-Captain of Eos
+1 Reflecting Pool
+1 Rejuvenating Springs
+1 Rest in Peace
+1 Rule of Law
+1 Savannah
+1 Sea of Clouds
+1 Sol Ring
+1 Sower of Temptation
+1 Spara's Headquarters
+1 Stony Silence
+1 Swan Song
+1 Swords to Plowshares
+1 Talisman of Curiosity
+1 Talisman of Progress
+1 Azorius Signet
+1 Tangle Wire
+1 Teferi, Time Raveler
+1 Temple Garden
+1 Thalia, Guardian of Thraben
+1 Thalia, Heretic Cathar
+1 Thought Vessel
+1 Three Visits
+1 Toski, Bearer of Secrets
+1 Treachery
+1 Tropical Island
+1 Tundra
+1 Willbreaker
+1 Windswept Heath
+1 Yavimaya, Cradle of Growth
