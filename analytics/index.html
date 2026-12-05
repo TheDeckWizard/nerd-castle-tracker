@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Nerd Castle — Card Analytics</title>
-<meta name="theme-color" content="#00061e">
+<meta name="theme-color" content="#000616">
 <meta name="apple-mobile-web-app-title" content="Nerd Castle">
 <link rel="icon" href="../nerd_castle_icon.png">
 <link rel="apple-touch-icon" href="../icon-180.png">
@@ -21,12 +21,13 @@
       <small id="upd">Loading…</small>
     </div>
   </div>
-  <nav>
-    <a href="../public/">Public page</a>
+  <nav id="tabs">
     <a href="../">Deck tracker</a>
-    <a href="../#cards">Tracker all cards</a>
-    <a href="#lists" class="on">Top lists</a>
-    <a href="#search">Search</a>
+    <a href="#lists" data-tab="lists" class="on">Top lists</a>
+    <a href="#cardlists" data-tab="cardlists">Card lists</a>
+    <a href="#testing" data-tab="testing">Testing stats</a>
+    <a href="#search" data-tab="search">Search</a>
+    <a href="../public/">Public page</a>
   </nav>
 </header>
 <main id="main">
@@ -34,11 +35,19 @@
     <img class="mark" src="../nerd_castle_icon.png" alt="">
     <div>
       <h2>Every tested card, plus the rest of Magic</h2>
-      <p class="muted">Our playtest stats stay in their own lane (baseline games only; timeouts and crashes excluded). Prices come from the same Card Kingdom / Scryfall data the tracker already refreshes. Open a card for the full breakdown, or jump back to the <a href="../">deck tracker</a>.</p>
+      <p class="muted">Playtest stats stay in their own lane (baseline games only; timeouts, crashes and '@' upgrade-test seats excluded). Prices are Card Kingdom. Card names open Scryfall; tap a row for similar cards and combos.</p>
     </div>
   </div>
-  <section id="lists"></section>
-  <section id="search">
+  <section id="lists" class="tab"></section>
+  <section id="cardlists" class="tab" hidden>
+    <h2>Card lists</h2>
+    <div class="dims" id="dims"></div>
+    <div class="opts" id="opts"></div>
+    <p class="muted" id="cl-rule"></p>
+    <div id="cl-out"></div>
+  </section>
+  <section id="testing" class="tab" hidden><p class="muted">Loading testing stats…</p></section>
+  <section id="search" class="tab" hidden>
     <h2>Search all cards</h2>
     <p class="muted">Search the Scryfall catalog we already keep on this site. Tested cards link to their stats. Untested cards are marked clearly and still open a Scryfall page.</p>
     <input class="search" id="q" type="search" placeholder="Card name, type, or tag" autocomplete="off">
@@ -53,5 +62,6 @@
   </div>
 </footer>
 <script src="analytics.js"></script>
+<script src="analytics-dt20.js"></script>
 </body>
 </html>

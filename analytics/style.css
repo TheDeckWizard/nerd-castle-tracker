@@ -40,3 +40,30 @@ td.tl{white-space:normal;max-width:220px}
 .badge{display:inline-block;background:var(--ac);color:var(--ink);border-radius:99px;padding:0 6px;font-size:11px;margin-left:2px}
 .tabs{display:flex;gap:6px;margin:8px 0;flex-wrap:wrap}
 .deck,.listcard,.builder,.met div,.tw,.oracle,.prcard,.lb a{border:1px solid var(--line)}.tagline{color:var(--gold)}nav a:hover{border-color:var(--line)}
+
+/* DT20-THEME-START: Deck Wizard look from the Drive "Web Page" mockups (navy starfield, gold frames, serif gold titles, mana-colour pips). Existing emblem only; no new mascot. */
+:root{--bg:#000616;--card:#0a1230;--card2:#060b22;--tx:#f5ecd6;--mu:#bfae92;--ac:#d39a4f;--gold:#f2d27c;--gold2:#b87a35;--line:rgba(226,178,96,.42);--glow:rgba(242,210,124,.20);--mW:#f6e9c4;--mU:#3f8fd8;--mB:#8a7aa0;--mR:#e2593c;--mG:#3faa6b;--mC:#c9c4bb}
+body{background:
+ radial-gradient(1px 1px at 12% 18%,rgba(255,255,255,.55) 50%,transparent 51%),
+ radial-gradient(1px 1px at 68% 9%,rgba(255,255,255,.45) 50%,transparent 51%),
+ radial-gradient(1.5px 1.5px at 83% 42%,rgba(255,236,190,.5) 50%,transparent 51%),
+ radial-gradient(1px 1px at 31% 63%,rgba(255,255,255,.35) 50%,transparent 51%),
+ radial-gradient(1px 1px at 52% 84%,rgba(255,255,255,.4) 50%,transparent 51%),
+ radial-gradient(1200px 620px at 50% -10%,#14204a 0%,#071034 38%,#000616 72%) fixed,var(--bg);background-size:320px 320px,410px 410px,520px 520px,370px 370px,450px 450px,auto,auto;background-attachment:fixed}
+header{background:linear-gradient(180deg,rgba(3,9,32,.97),rgba(0,6,22,.93));border-bottom:1px solid transparent;border-image:linear-gradient(90deg,transparent,var(--gold2),var(--gold),var(--gold2),transparent) 1;box-shadow:0 6px 24px rgba(0,0,0,.45)}
+h1,h2,h3,.brand-txt h1{font-family:"Cinzel","Trajan Pro",Palatino,"Palatino Linotype","Book Antiqua",Georgia,serif;letter-spacing:.03em}
+h1,h2,.brand-txt h1{background:linear-gradient(180deg,#fff3c4 0%,#f2d27c 45%,#b87a35 100%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 0 18px var(--glow)}
+h2{border-bottom:1px solid var(--line);padding-bottom:4px}
+.logo,.hero-ana .mark{box-shadow:0 0 0 1.5px var(--gold),0 0 0 4px #050a20,0 0 0 5.5px var(--gold2),0 0 18px var(--glow)}
+nav a{border:1px solid var(--line);background:linear-gradient(180deg,#0e1638,#070c24)}
+nav a:hover{border-color:var(--gold);color:var(--tx)}
+nav a.on{background:linear-gradient(180deg,#f6dc8c,#c88a3e);color:#1a1006;border-color:var(--gold);box-shadow:0 0 12px var(--glow)}
+.deck,.listcard,.builder,.met div,.tw,.oracle,.prcard,.lb a,.notice,.rec{background:linear-gradient(180deg,var(--card),var(--card2));border:1px solid var(--line);box-shadow:inset 0 0 0 1px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,230,170,.08),0 4px 18px rgba(0,0,0,.35);border-radius:12px}
+.deck:hover,.listcard:hover,.lb a:hover{border-color:var(--gold);box-shadow:inset 0 0 0 1px rgba(0,0,0,.55),0 0 16px var(--glow)}
+.btn,button.mode{background:linear-gradient(180deg,#f6dc8c,#c88a3e);color:#1a1006;border:1px solid var(--gold);border-radius:99px}
+.btn.sec,button.mode:not(.on){background:linear-gradient(180deg,#0e1638,#070c24);color:var(--tx);border:1px solid var(--line)}
+.listcard em,.tagline{color:var(--gold)}
+.site-foot{border-top:1px solid transparent;border-image:linear-gradient(90deg,transparent,var(--gold2),transparent) 1}
+.pip{display:inline-block;width:14px;height:14px;border-radius:50%;margin-right:2px;vertical-align:-2px;box-shadow:0 0 0 1px rgba(0,0,0,.6),0 0 0 2px var(--gold2)}
+.pip.W{background:var(--mW)}.pip.U{background:var(--mU)}.pip.B{background:var(--mB)}.pip.R{background:var(--mR)}.pip.G{background:var(--mG)}.pip.C{background:var(--mC)}
+/* DT20-THEME-END */
