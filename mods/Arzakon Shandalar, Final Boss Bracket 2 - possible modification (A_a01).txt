@@ -1,5 +1,5 @@
 // Possible modification of: Arzakon Shandalar, Final Boss Bracket 2 (My Active Decks)
-// Test key: A_a01@i004   generated 2026-12-06T05:53:47-0500
+// Test key: A_a01@i004   generated 2026-12-06T06:08:57-0500
 // Accepted swap: OUT Lightning Greaves / IN Captain America's Shield  (+6.0 pts over A_a01, 95% CI +0.2 to +11.8, 284 games)
 // Status: testing  pass 2  candidates tested 4
 
