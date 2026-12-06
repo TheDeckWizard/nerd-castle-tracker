@@ -1,0 +1,108 @@
+// Possible modification of: Experimental Voltron (My Active Decks)
+// Test key: A_a07@i004   generated 2026-12-06T07:16:13-0500
+// Accepted swap: OUT Bastion of Remembrance / IN Windcrag Siege  (+6.1 pts over A_a07, 95% CI +0.7 to +11.5, 290 games)
+// Status: testing  pass 2  candidates tested 4
+
+// Commander
+1 Kenrith, the Returned King
+
+// Deck
+1 Arcane Signet
+1 Ares, God of War
+1 Armory Automaton
+1 Barret, Avalanche Leader
+1 Windcrag Siege
+1 Battlemage's Bracers
+1 Beatrix, Loyal General
+1 Behemoth Sledge
+1 Blade of Selves
+1 Bladegraft Aspirant
+1 Bloodfell Caves
+1 Blossoming Sands
+1 Breath of Fury
+1 Celestial Armor
+1 Cloud, Planet's Champion
+1 Codsworth, Handy Helper
+1 Combat Celebrant
+1 Command Tower
+1 Darkmoss Bridge
+1 Dismal Backwater
+1 Dogmeat, Ever Loyal
+1 Eater of Virtue
+1 Escape Tunnel
+1 Everlasting Torment
+1 Evolving Wilds
+1 Experimental Armor
+1 Falcon's Wing Harness
+1 Fisk Tower
+1 Foot Headquarters
+1 Forensic Gadgeteer
+1 Forest
+1 Forest
+1 Forest
+1 Forest
+1 Galea, Kindler of Hope
+1 Genji Glove
+1 Hell's Kitchen
+1 Helm of the Host
+1 Illusionist's Bracers
+1 Intangible Virtue
+1 Iron Hills Stalwart
+1 Island
+1 Island
+1 Island
+1 Island
+1 Kaya, Intangible Slayer
+1 Kindred Boon
+1 Lavaspur Boots
+1 Mantle of the Ancients
+1 Meteor Sword
+1 Mithril Coat
+1 Mountain
+1 Mountain
+1 Mountain
+1 Mountain
+1 Mutant Town
+1 On Serra's Wings
+1 Pip-Boy 3000
+1 Plains
+1 Plains
+1 Plains
+1 Plains
+1 Power Pack
+1 Prismatic Undercurrents
+1 Prodigious Growth
+1 Prowler's Helm
+1 Puresteel Paladin
+1 Redemption Arc
+1 Resourceful Defense
+1 Return the Favor
+1 Rupture Spire
+1 Samurai's Katana
+1 Shielded by Faith
+1 Sol Ring
+1 Spell Pierce
+1 Starnheim Courser
+1 Strong Back
+1 Super-Soldier Serum
+1 Swamp
+1 Swamp
+1 Swamp
+1 Swamp
+1 Swiftfoot Boots
+1 Swiftwater Cliffs
+1 Sword of the Meek
+1 Thornwood Falls
+1 Thriving Bluff
+1 Thriving Grove
+1 Thriving Heath
+1 Thriving Isle
+1 Thriving Moor
+1 Tranquil Cove
+1 Twinblade Blessing
+1 Vibranium Energy Daggers
+1 Vibrant Cityscape
+1 Whirlwind of Thought
+1 Whispersilk Cloak
+1 Wind-Scarred Crag
+1 Wizard's Staff
