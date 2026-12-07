@@ -1,5 +1,5 @@
 // Possible modification of: Hinata the Slinger (My Active Decks)
-// Test key: A_a10@i004   generated 2026-12-06T22:03:05-0500
+// Test key: A_a10@i004   generated 2026-12-06T22:20:00-0500
 // Accepted swap: OUT Circle of Protection: Shadow / IN Impact Tremors  (+18.1 pts over A_a10, 95% CI +12.7 to +23.5, 282 games)
 // Status: testing  pass 2  candidates tested 4
 
