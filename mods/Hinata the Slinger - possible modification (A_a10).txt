@@ -1,0 +1,108 @@
+// Possible modification of: Hinata the Slinger (My Active Decks)
+// Test key: A_a10@i004   generated 2026-12-06T20:06:13-0500
+// Accepted swap: OUT Circle of Protection: Shadow / IN Impact Tremors  (+18.1 pts over A_a10, 95% CI +12.7 to +23.5, 282 games)
+// Status: testing  pass 2  candidates tested 4
+
+// Commander
+1 Hinata, Dawn-Crowned
+
+// Deck
+1 Aang's Iceberg
+1 Abandoned Air Temple
+1 Adaptive Training Post
+1 Agna Qel'a
+1 Angelic Skirmisher
+1 Apprentice Wizard
+1 Benevolent Unicorn
+1 Blood Moon
+1 Blue Ward
+1 Boiling Seas
+1 Burn from Within
+1 Chain Reaction
+1 Chain of Plasma
+1 Chain of Silence
+1 Chained to the Rocks
+1 Circle of Protection: Green
+1 Circle of Protection: Red
+1 Impact Tremors
+1 Circle of Protection: White
+1 Counterspell
+1 Crawlspace
+1 Daily Bugle Building
+1 Dazzling Beauty
+1 Dig Through Time
+1 Dirgur Focusmage
+1 Dispense Justice
+1 Efreet Weaponmaster
+1 Elminster
+1 Energy Vortex
+1 Escape Tunnel
+1 Evolving Wilds
+1 Family Reunion
+1 Fields of Strife
+1 Flashfires
+1 Gandalf's Sanction
+1 Gilded Light
+1 Hellkite Tyrant
+1 Helm of Awakening
+1 Island
+1 Island
+1 Island
+1 Island
+1 Island
+1 Island
+1 Jeskai Ascendancy
+1 Jeskai Charm
+1 Light of Day
+1 Lightning Bolt
+1 Mana Chains
+1 Maximum Carnage
+1 Mocking Sprite
+1 Mountain
+1 Mountain
+1 Mountain
+1 Mountain
+1 Mountain
+1 Noble Benefactor
+1 North Pole Gates
+1 Orcish Spy
+1 Pain for All
+1 Perplexing Chimera
+1 Plains
+1 Plains
+1 Plains
+1 Plains
+1 Plains
+1 Plains
+1 Power Sink
+1 Prismari Campus
+1 Psychic Spiral
+1 Rabanastre, Royal City
+1 Razortide Bridge
+1 Redirect Lightning
+1 Regenerations Restored
+1 Resonating Lute
+1 Saheeli, Sublime Artificer
+1 Salvager of Secrets
+1 Secret of Bloodbending
+1 Shape Anew
+1 Shimmering Wings
+1 Simic Manipulator
+1 Spectacle Summit
+1 Spinerock Tyrant
+1 Spirit Away
+1 Sun-Blessed Peak
+1 Swiftwater Cliffs
+1 Taunting Kobold
+1 Thriving Heath
+1 Thriving Isle
+1 Tidespout Tyrant
+1 Tormod's Crypt
+1 Tranquil Cove
+1 University Campus
+1 Vibrant Cityscape
+1 Wall of Nets
+1 Willbender
+1 Wind-Scarred Crag
+1 Wisdom of Ages
+1 Zada, Hedron Grinder
