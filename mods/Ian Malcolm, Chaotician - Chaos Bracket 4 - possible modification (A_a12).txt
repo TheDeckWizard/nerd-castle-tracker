@@ -1,0 +1,94 @@
+// Possible modification of: Ian Malcolm, Chaotician - Chaos Bracket 4 (My Active Decks)
+// Test key: A_a12@i004   generated 2026-12-07T16:12:08-0500
+// Accepted swap: OUT Chance Encounter / IN Teferi's Ageless Insight  (+15.3 pts over A_a12, 95% CI +9.8 to +20.7, 289 games)
+// Status: done  pass 2  candidates tested 4
+
+// Commander
+1 Ian Malcolm, Chaotician
+
+// Deck
+1 Agent of Treachery
+1 An Offer You Can't Refuse
+1 Ancient Tomb
+1 Arcane Signet
+1 Arid Mesa
+1 Blasphemous Act
+1 Blatant Thievery
+1 Blood Moon
+1 Bolt Bend
+1 Teferi's Ageless Insight
+1 Chaos Warp
+1 Command Tower
+1 Consecrated Sphinx
+1 Curiosity
+1 Cyclonic Rift
+1 Deflecting Swat
+1 Dramatic Reversal
+1 Dualcaster Mage
+1 Etali, Primal Storm
+1 Everflowing Chalice
+1 Exotic Orchard
+1 Faerie Mastermind
+1 Fevered Visions
+1 Fierce Guardianship
+1 Fiery Islet
+1 Force of Negation
+1 Gamble
+1 Geier Reach Sanitarium
+1 Hive Mind
+1 Homeward Path
+1 Howling Mine
+1 Insurrection
+8 Island
+1 Isochron Scepter
+1 Jace, Wielder of Mysteries
+1 Jeska's Will
+1 Kami of the Crescent Moon
+1 Knowledge Pool
+1 Krark's Thumb
+1 Lightning Greaves
+1 Mana Drain
+1 Mikokoro, Center of the Sea
+1 Mind's Dilation
+1 Misty Rainforest
+1 Mithril Coat
+8 Mountain
+1 Mystic Remora
+1 Mystic Sanctuary
+1 Narset's Reversal
+1 Narset, Parter of Veils
+1 Niv-Mizzet, Parun
+1 Ophidian Eye
+1 Otawara, Soaring City
+1 Pact of Negation
+1 Perplexing Chimera
+1 Possibility Storm
+1 Prismatic Vista
+1 Psychosis Crawler
+1 Razorkin Needlehead
+1 Reliquary Tower
+1 Rhystic Study
+1 Riverglide Pathway
+1 Scalding Tarn
+1 Scrawling Crawler
+1 Shivan Reef
+1 Sol Ring
+1 Spellskite
+1 Spirebluff Canal
+1 Steam Vents
+1 Stolen Strategy
+1 Stranglehold
+1 Sulfur Falls
+1 Swiftfoot Boots
+1 Talisman of Creativity
+1 Teferi's Puzzle Box
+1 Thassa's Oracle
+1 The Locust God
+1 Training Center
+1 Twinflame
+1 Underworld Breach
+1 Warp World
+1 Wheel of Fortune
+1 Whispersilk Cloak
+1 Windfall
+1 Zealous Conscripts
