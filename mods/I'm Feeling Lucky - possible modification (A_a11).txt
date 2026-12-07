@@ -1,0 +1,107 @@
+// Possible modification of: I'm Feeling Lucky (My Active Decks)
+// Test key: A_a11@i004   generated 2026-12-07T04:21:46-0500
+// Accepted swap: OUT Hoarding Ogre / IN Arasta of the Endless Web  (+17.9 pts over A_a11, 95% CI +12.3 to +23.4, 284 games)
+// Status: improving  pass 2  candidates tested 4
+
+// Commander
+1 Cromat
+
+// Deck
+1 Adorable Kitten
+1 As Luck Would Have It
+1 Atomwheel Acrobats
+1 Bamboozling Beeble
+1 Boing!
+1 Box of Free-Range Goblins
+1 Brazen Dwarf
+1 Chaos Channeler
+1 Circuits Act
+1 Clone
+1 Comet, Stellar Pup
+1 Complaints Clerk
+1 Contact Other Plane
+1 Critical Hit
+1 Darkmoss Bridge
+1 Dee Kay, Finder of the Lost
+1 Dimension X
+1 Djinni Windseer
+1 Druid of the Emerald Grove
+1 Earth-Cult Elemental
+1 Exsanguinate
+1 Farideh's Fireball
+1 Feywild Trickster
+1 Foot Headquarters
+1 Forest
+1 Forest
+1 Forum of Amity
+1 Frontier Bivouac
+1 Goblin Bowling Team
+1 Goblin Morningstar
+1 Goldmire Bridge
+1 Graypelt Refuge
+1 Ground Pounder
+1 Growth Spurt
+1 Hammer Jammer
+1 Herald of Hadar
+1 Arasta of the Endless Web
+1 Illegitimate Business
+1 Inhumaniac
+1 Island
+1 Island
+1 Jumbo Imp
+1 Jungle Shrine
+1 Krazy Kow
+1 Loathsome Troll
+1 Lorehold Campus
+1 Mad Science Fair Project
+1 Marauding Blight-Priest
+1 Mirage Mesa
+1 Monoxa, Midway Manager
+1 Mother Kangaroo
+1 Mountain
+1 Mountain
+1 Mutant Town
+1 Mystic Monastery
+1 Negate
+1 New Generation's Technique
+1 Nomad Outpost
+1 North Pole Gates
+1 Numbing Jellyfish
+1 Opulent Palace
+1 Overlaid Terrain
+1 Overwhelming Encounter
+1 Painiac
+1 Pair o' Dice Lost
+1 Pillar Launch
+1 Pixie Guide
+1 Plains
+1 Plains
+1 Priority Boarding
+1 Prismari Campus
+1 Quandrix Campus
+1 Recruitment Drive
+1 Resolute Veggiesaur
+1 Rustvale Bridge
+1 Sandsteppe Citadel
+1 Sanguine Bond
+1 Silverquill Campus
+1 Six-Sided Die
+1 Skybridge Towers
+1 Skyshroud Elf
+1 Spiked Pit Trap
+1 Steel Squirrel
+1 Swamp
+1 Swamp
+1 Swarming Goblins
+1 TCRI Building
+1 Tanglepool Bridge
+1 Team Avatar
+1 The Space Family Goblinson
+1 Thornglint Bridge
+1 Unknown Shores
+1 Urban Retreat
+1 Vegetation Abomination
+1 Vengeful Bloodwitch
+1 Willing Test Subject
+1 Witherbloom Campus
+1 Xenosquirrels
