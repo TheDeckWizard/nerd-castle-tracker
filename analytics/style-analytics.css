@@ -37,3 +37,12 @@ ol.cl .tag{font-size:10px;padding:1px 6px;border-radius:6px;border:1px solid var
 .tw table{width:100%;border-collapse:collapse;font-size:13px}.tw th,.tw td{padding:5px 8px;border-bottom:1px solid var(--line);text-align:left}.tw th{color:var(--gold)}
 .tw{overflow-x:auto;padding:4px;margin:6px 0 14px}
 /* DT20-ANALYTICS-END */
+
+/* DT-23 best | worst side-by-side lists */
+.bwgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:10px 0}
+.bw li{flex-wrap:wrap}.bw li .row{display:flex;gap:8px;align-items:baseline;flex:1 1 100%;min-width:0}
+.bw li small{flex:1 1 100%;padding-left:26px;font-size:11px}
+.bw.good h3{color:#7bd88f}.bw.bad h3{color:#e58b8b}
+.bwgroup{margin:10px 0;background:rgba(255,255,255,.03);border-radius:12px;padding:6px 10px}
+.bwgroup summary{cursor:pointer;padding:6px 0}
+@media(max-width:560px){.bwgrid{gap:6px}.bw li small{padding-left:0}}
