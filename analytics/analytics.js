@@ -15,12 +15,14 @@
     if(!rows||!rows.length) return `<article class="listcard"><h3>${esc(title)}</h3><p class="muted">No rows yet.</p></article>`;
     return `<article class="listcard"><h3>${esc(title)}</h3><ol>${rows.slice(0,10).map(r=>`<li><span>${esc(r.n)}</span><em>${fmt(r)}</em></li>`).join('')}</ol></article>`;
   }
-  function deckCard(title, rows){
-    return plainCard(title, rows, r=>r.wr+'% · '+(r.games||0).toLocaleString()+' games');
+  const hidNote = n => n>0 ? `<small class="muted">${n} decks under 100 games hidden</small>` : '';
+  const withNote = (h,n) => h.replace(/<\/article>\s*$/, hidNote(n)+'</article>');
+  function deckCard(title, rows, hid){
+    return withNote(plainCard(title, rows, r=>r.wr+'% · '+(r.games||0).toLocaleString()+' games'), hid);
   }
   function render(L){
     $('#upd').textContent = 'Updated '+(L.generated||'').replace('T',' ').slice(0,22)+' ET';
-    const Lst = L.lists||{};
+    const Lst = L.lists||{}, H = L.hidden||{};
     $('#lists').innerHTML = `<h2>Top 20 lists</h2>
       <p class="muted">${esc(L.note||'')}</p>
       <div class="lists">
@@ -37,19 +39,19 @@
       <h2>Top 10 decks (all tested decks)</h2>
       <p class="muted">${esc(L.deck_rule||'')}</p>
       <div class="lists">
-        ${deckCard('Most tested decks', Lst.decks_games)}
-        ${deckCard('Highest win rate', Lst.decks_wr)}
-        ${Object.keys(Lst.decks_by_bracket||{}).sort((a,b)=>parseFloat(a)-parseFloat(b)).map(b=>deckCard('Bracket '+b, Lst.decks_by_bracket[b])).join('')}
+        ${deckCard('Most tested decks', Lst.decks_games, H.decks_games)}
+        ${deckCard('Highest win rate', Lst.decks_wr, H.decks_wr)}
+        ${Object.keys(Lst.decks_by_bracket||{}).sort((a,b)=>parseFloat(a)-parseFloat(b)).map(b=>deckCard('Bracket '+b, Lst.decks_by_bracket[b], (H.decks_by_bracket||{})[b])).join('')}
       </div>
       <h2>Top 10 by color identity</h2>
       <div class="lists">
         ${plainCard('Color identities by win rate', Lst.color_identity, r=>r.wr+'% · '+r.decks+' decks · '+(r.games||0).toLocaleString()+' games')}
         ${plainCard('Most tested color identities', Lst.color_identity_games, r=>(r.games||0).toLocaleString()+' games · '+r.decks+' decks')}
-        ${Object.keys(Lst.decks_by_ci||{}).map(ci=>deckCard('Best '+ci+' decks', Lst.decks_by_ci[ci])).join('')}
+        ${Object.keys(Lst.decks_by_ci||{}).map(ci=>deckCard('Best '+ci+' decks', Lst.decks_by_ci[ci], (H.decks_by_ci||{})[ci])).join('')}
       </div>
       <h2>Same-bracket vs mixed-bracket games</h2>
       <p class="muted">Every game is tagged with all four seats' brackets. The two lanes are separate win rates and are never combined. Games so far: ${esc(Object.entries(L.bracket_mix_games||{}).map(([k,v])=>k+' '+Number(v).toLocaleString()).join(' · ')||'–')}.</p>
-      <div class="lists">${plainCard('Decks with both lanes (50+ counted games each)', Lst.bracket_lanes, r=>'same '+r.same_wr+'% ('+r.same_games+') · mixed '+r.mixed_wr+'% ('+r.mixed_games+')')}</div>`;
+      <div class="lists">${withNote(plainCard('Decks with both lanes (50+ counted games each)', Lst.bracket_lanes, r=>'same '+r.same_wr+'% ('+r.same_games+') · mixed '+r.mixed_wr+'% ('+r.mixed_games+')'), H.bracket_lanes)}</div>`;
     const src = L.sources||{};
     $('#src').innerHTML = `Sources: ${esc(src.testing||'our testing')} · prices: ${esc(src.prices||'')} · ${esc(src.scryfall||'')} · EDHREC: ${esc(src.edhrec||'not included')}. ${L.n_tested||0} tested cards, ${L.n_owned||0} owned in the tested set.`;
   }

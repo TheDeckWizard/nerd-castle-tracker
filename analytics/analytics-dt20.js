@@ -69,7 +69,7 @@
       <h3>Games per hour, last 48 hours</h3><div class="bars">${d.hourly_48h.map(h=>`<span title="${esc(h.h)} ET: ${h.games} games, ${h.timeouts} timeouts, ${h.crashes} crashes" style="height:${Math.round(100*h.games/mx)}%"><i style="height:${h.games?Math.round(100*h.timeouts/h.games):0}%"></i></span>`).join('')}</div><small class="muted">Gold = games finished; red = share that timed out.</small>
       <h3>Daily, last 14 days</h3>${table(d.daily_14d,[['day','Day'],['finished','Finished'],['counted','Counted'],['per_hour','Games/h'],['timeout_pct','Timeout %'],['crashes','Crashes'],['stalls','Stalls'],['avg_game_min','Avg min']])}
       <h3>By lane, last 24 hours</h3>${table(d.w24h.lanes,[['lane','Lane (run tag)'],['games','Games'],['timeouts','Timeouts'],['to_pct','Timeout %'],['crashes','Crashes'],['draws','Draws']])}
-      <h3>Decks most often in timed-out games, last 7 days</h3>${table(d.timeout_decks_7d,[['deck','Deck key'],['games','Seat games'],['timeouts','Timed out'],['to_pct','Timeout %']])}
+      <h3>Decks most often in timed-out games, last 7 days</h3>${table(d.timeout_decks_7d,[['deck','Deck key'],['games','Seat games'],['timeouts','Timed out'],['to_pct','Timeout %']])}${d.timeout_decks_7d_hidden?`<small class="muted">${d.timeout_decks_7d_hidden} decks under 100 games hidden</small>`:''}
       <h3>6-hour snapshots</h3>${table(d.history.slice().reverse(),[['generated','Run',r=>String(r.generated).replace('T',' ').slice(0,16)],['mtg_par','PAR'],['finished','Finished'],['per_hour','Games/h'],['timeout_pct','Timeout %'],['crashes','Crashes'],['stalls','Stalls'],['avg_game_min','Avg min']])}`;
   }
   show(location.hash.slice(1)||'lists');

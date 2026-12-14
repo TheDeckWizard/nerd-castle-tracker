@@ -28,28 +28,32 @@
     return loadFlags._ing;
   }
 
-  const cardList=(title,rows,fmt)=>{
+  const cardList0=(title,rows,fmt)=>{
     if(!rows||!rows.length) return `<article class="listcard"><h3>${esc(title)}</h3><p class="muted">No rows yet.</p></article>`;
     const href = r => 'https://scryfall.com/search?q='+encodeURIComponent('!"'+(r.n||'')+'"');
     return `<article class="listcard"><h3>${esc(title)}</h3><ol>${rows.slice(0,10).map(r=>`<li>${r.decks!=null&&r.wins!=null&&!r.typ?`<span>${esc(r.n)}</span>`:`<a href="${href(r)}" target="_blank" rel="noopener">${esc(r.n)}</a>`}<em>${fmt(r)}</em></li>`).join('')}</ol></article>`;
   };
-  const deckList=(title,rows)=>{
+  const deckList0=(title,rows)=>{
     if(!rows||!rows.length) return `<article class="listcard"><h3>${esc(title)}</h3><p class="muted">No rows yet.</p></article>`;
     return `<article class="listcard"><h3>${esc(title)}</h3><ol>${rows.slice(0,10).map(r=>`<li><span>${esc(r.n)}<small class="muted"> ${esc(r.typ||'')} · B${esc(r.bracket)} · ${esc(r.ci||'')}</small></span><em>${r.wr}% · ${(r.games||0).toLocaleString()} games</em></li>`).join('')}</ol></article>`;
   };
+  const _hn=n=>n>0?`<small class="muted">${n} decks under 100 games hidden</small>`:'';
+  const _wn=(h,n)=>h.replace(/<\/article>\s*$/, _hn(n)+'</article>');
+  const cardList=(t,r,f,n)=>_wn(cardList0(t,r,f),n);
+  const deckList=(t,r,n)=>_wn(deckList0(t,r),n);
   const wr = r => r.wr!=null ? `${r.wr}% · ${r.games} games` : `${r.games||0} games`;
 
   function renderLists(L){
-    const Lst=L.lists||{};
+    const Lst=L.lists||{}, H=L.hidden||{};
     const cats=Lst.by_category||{};
     const catBlocks=CAT_ORDER.filter(k=>cats[k]&&cats[k].length).map(k=>
       cardList(k[0].toUpperCase()+k.slice(1), cats[k], r=>pct(r.impact)+' pts')
     ).join('');
     const brBlocks=Object.keys(Lst.commanders_by_bracket||{}).sort((a,b)=>parseFloat(a)-parseFloat(b)).map(b=>
-      cardList('Bracket '+b, Lst.commanders_by_bracket[b], wr)
+      cardList('Bracket '+b, Lst.commanders_by_bracket[b], wr, (H.commanders_by_bracket||{})[b])
     ).join('');
     const famBlocks=Object.keys(Lst.commanders_by_family||{}).sort().map(f=>
-      cardList(f, Lst.commanders_by_family[f], r=>`${r.games} games · `+wr(r))
+      cardList(f, Lst.commanders_by_family[f], r=>`${r.games} games · `+wr(r), (H.commanders_by_family||{})[f])
     ).join('');
     $('#lists').innerHTML = `<h2>Top 10 from our testing</h2>
       <p class="muted">${esc(L.note||'Baseline games only.')}</p>
@@ -69,16 +73,16 @@
         <summary>Top decks from all our testing</summary>
         <p class="muted">${esc(L.deck_rule||'')}</p>
         <div class="lists">
-          ${deckList('Most tested decks', Lst.decks_games)}
-          ${deckList('Highest win rate', Lst.decks_wr)}
+          ${deckList('Most tested decks', Lst.decks_games, H.decks_games)}
+          ${deckList('Highest win rate', Lst.decks_wr, H.decks_wr)}
         </div>
         <h3 class="subhead">By bracket</h3>
-        <div class="lists">${Object.keys(Lst.decks_by_bracket||{}).sort((a,b)=>parseFloat(a)-parseFloat(b)).map(b=>deckList('Bracket '+b, Lst.decks_by_bracket[b])).join('')||'<p class="muted">No bracket splits yet.</p>'}</div>
+        <div class="lists">${Object.keys(Lst.decks_by_bracket||{}).sort((a,b)=>parseFloat(a)-parseFloat(b)).map(b=>deckList('Bracket '+b, Lst.decks_by_bracket[b], (H.decks_by_bracket||{})[b])).join('')||'<p class="muted">No bracket splits yet.</p>'}</div>
         <h3 class="subhead">By color identity</h3>
         <div class="lists">
           ${cardList('Color identities by win rate', Lst.color_identity, r=>`${r.wr}% · ${r.decks} decks · ${(r.games||0).toLocaleString()} games`)}
           ${cardList('Most tested color identities', Lst.color_identity_games, r=>`${(r.games||0).toLocaleString()} games · ${r.decks} decks`)}
-          ${Object.keys(Lst.decks_by_ci||{}).map(ci=>deckList('Best '+ci+' decks', Lst.decks_by_ci[ci])).join('')}
+          ${Object.keys(Lst.decks_by_ci||{}).map(ci=>deckList('Best '+ci+' decks', Lst.decks_by_ci[ci], (H.decks_by_ci||{})[ci])).join('')}
         </div>
       </details>
       <details class="split" open>
@@ -90,8 +94,8 @@
         <summary>Our active commanders</summary>
         <p class="muted">Official Nerd Castle commanders only. Counted baseline games; variant copies, frozen lists, and other players' decks are left out.</p>
         <div class="lists">
-          ${cardList('Most tested', Lst.commanders_games, wr)}
-          ${cardList('Highest win rate (200+ games)', Lst.commanders_wr, wr)}
+          ${cardList('Most tested', Lst.commanders_games, wr, H.commanders_games)}
+          ${cardList('Highest win rate (200+ games)', Lst.commanders_wr, wr, H.commanders_wr)}
         </div>
         <h3 class="subhead">By bracket</h3>
         <div class="lists">${brBlocks||'<p class="muted">No commander bracket splits yet.</p>'}</div>
