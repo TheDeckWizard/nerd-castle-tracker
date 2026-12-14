@@ -1,0 +1,106 @@
+// Possible modification of: Auntie Ool, Cursewretch (My Active Decks)
+// Test key: A_a02_B3   generated 2026-12-14T13:08:46-0500
+// Bracket 3 copy vs your list: in sheoldred, whispering one, darksteel angel; out sol ring, contagion clasp
+// Status: waiting_baseline  pass 1  candidates tested 0
+
+// Commander
+1 Auntie Ool, Cursewretch
+
+// Deck
+1 Sheoldred, Whispering One
+1 Darksteel Angel
+1 Arcane Signet
+1 Assassin's Trophy
+1 Bastion of Remembrance
+1 Beast Within
+1 Beetleback Chief
+1 Black Sun's Zenith
+1 Blood Artist
+1 Bloodfell Caves
+1 Blowfly Infestation
+1 Boggart Cursecrafter
+1 Boggart Ram-Gang
+1 Carnifex Demon
+1 Champion of the Weird
+1 Chaos Spewer
+1 Chasm Guide
+1 Cinder Barrens
+1 Command Tower
+1 Contagion Engine
+1 Dark Ritual
+1 Dawn-Blessed Pennant
+1 Doomwake Giant
+1 Draconautics Engineer
+1 Eclipsed Boggart
+1 Eclipsed Realms
+1 Empty the Warrens
+1 Escape Tunnel
+1 Evolution Sage
+1 Evolving Wilds
+1 Flourishing Defenses
+1 Forest
+1 Forest
+1 Forest
+1 Forest
+1 Forest
+1 Foul Orchard
+1 Gateway Plaza
+1 Goblin Bombardment
+1 Goblin Racketeer
+1 Goblin Trashmaster
+1 Gohn, Town of Ruin
+1 Gongaga, Reactor Town
+1 Gristle Glutton
+1 Grub's Command
+1 Grub, Storied Matriarch
+1 Gruul Guildgate
+1 Gutsplitter Gang
+1 Hapatra, Vizier of Poisons
+1 Incremental Blight
+1 Jungle Hollow
+1 Krenko, Baron of Tin Street
+1 Krenko, Mob Boss
+1 Liliana, Death Wielder
+1 Liliana, Dreadhorde General
+1 Looming Spires
+1 Memorial to Folly
+1 Morbid Opportunist
+1 Mountain
+2 Mountain
+1 Mountain
+1 Mountain
+1 Mudbutton Cursetosser
+1 Murder
+1 Necroskitter
+1 Nest of Scarabs
+1 Ophiomancer
+1 Public Thoroughfare
+1 Rakdos Guildgate
+1 Retched Wretch
+1 Rugged Highlands
+1 Shattergang Brothers
+1 Siege-Gang Commander
+1 Skinrender
+1 Skullclamp
+1 Soul Snuffers
+1 Swamp
+1 Swamp
+2 Swamp
+1 Swamp
+1 Taster of Wares
+1 Terminate
+1 The Reaper, King No More
+1 Thriving Grove
+1 Thriving Moor
+1 Traveling Plague
+1 Unbury
+1 Vial Smasher, Gleeful Grenadier
+1 Vibrant Cityscape
+1 Village Pillagers
+1 Viscera Seer
+1 Vraska, Betrayal's Sting
+1 Warren Torchmaster
+1 Yahenni, Undying Partisan
+1 Zada, Hedron Grinder
+1 Zhur-Taa Goblin
+1 Zulaport Cutthroat
