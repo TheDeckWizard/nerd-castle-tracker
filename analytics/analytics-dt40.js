@@ -47,7 +47,7 @@
           body.innerHTML = "<h3>Current Game Changers (" + d.game_changers.length + ")</h3><div class=tw><table><tr><th>Card</th><th>CI</th><th>USD</th><th>Games</th><th>Impact</th><th>Owned</th></tr>" + rows + "</table></div>";
         } else if(v==="former"){
           var rows = d.former_game_changers.map(function(c){
-            return "<tr><td><a target=_blank rel=noopener href='https://scryfall.com/search?q=!"" + encodeURIComponent(c.name) + ""'>" + esc(c.name) + "</a></td><td>" + esc(c.removed_date) + "</td><td>" + esc(c.note) + "</td></tr>";
+            return "<tr><td><a target=_blank rel=noopener href='https://scryfall.com/search?q=!\"' + encodeURIComponent(c.name) + '\"'>" + esc(c.name) + "</a></td><td>" + esc(c.removed_date) + "</td><td>" + esc(c.note) + "</td></tr>";
           }).join("");
           body.innerHTML = "<h3>Former Game Changers</h3><div class=tw><table><tr><th>Card</th><th>Removed</th><th>Notes</th></tr>" + rows + "</table></div>";
         } else if(v==="banned"){
