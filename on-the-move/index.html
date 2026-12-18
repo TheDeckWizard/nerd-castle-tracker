@@ -7,7 +7,7 @@
 <div id="otm-body"></div></main>
 <footer class="site-foot"><img class="logo sm" src="../nerd_castle_icon.png" width="28" height="28" alt=""><div><b>Nerd Castle</b> · On the Move (Private Tracker)</div></footer>
 <script>
-function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",""":"&quot;"}[c]));}
+function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));}
 fetch("data.json").then(r=>r.json()).then(d=>{
   document.getElementById("upd").textContent="Updated "+d.updated+" (auto-refreshes every 15 min)";
   var tv=d.tested_vs_untested;
