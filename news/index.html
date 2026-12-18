@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nerd Castle - News of the Realm</title><link rel="icon" href="../nerd_castle_icon.png"><link rel="stylesheet" href="../analytics/style.css"><link rel="stylesheet" href="../analytics/style-analytics.css"></head>
+<body><header><div class="brand"><img class="logo" src="../nerd_castle_icon.png" width="40" height="40" alt="Nerd Castle"><div class="brand-txt"><h1>News of the Realm</h1><p class="tagline">The Deck Wizard · Private Tracker</p><small id="upd">Loading...</small></div></div>
+<nav><a href="../">Deck tracker</a><a href="../analytics/">Card analytics</a><a href="../on-the-move/">On the Move</a><a href="../news/" class="on">News of the Realm</a><a href="../sdd/">Server Deck Design</a></nav></header>
+<main><div class="hero-ana"><div><h2>Official Magic: The Gathering &amp; Commander News</h2><p class="muted">Automatically refreshed on the T620 server from official Wizards of the Coast announcements. Every entry links directly to its official source.</p></div></div><div id="news-list"></div></main>
+<footer class="site-foot"><img class="logo sm" src="../nerd_castle_icon.png" width="28" height="28" alt=""><div><b>Nerd Castle</b> · News of the Realm (Private Tracker)</div></footer>
+<script>
+function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",""":"&quot;"}[c]));}
+fetch("data.json").then(r=>r.json()).then(d=>{
+  document.getElementById("upd").textContent="Updated "+d.updated+" · Official sources only";
+  document.getElementById("news-list").innerHTML=d.items.map(x=>"<article style='border:1px solid #1e293b;border-radius:10px;padding:14px;margin:10px 0;background:#0b1224'><div class=muted style='font-size:12px'>"+esc(x.category)+(x.date?" · "+esc(x.date):"")+"</div><h3 style='margin:4px 0'><a target=_blank rel=noopener href='"+esc(x.url)+"'>"+esc(x.title)+"</a></h3><p style='margin:6px 0'>"+esc(x.summary)+"</p><a target=_blank rel=noopener style='font-size:12px' href='"+esc(x.url)+"'>Official source: "+esc(x.url)+"</a></article>").join("");
+});</script></body></html>

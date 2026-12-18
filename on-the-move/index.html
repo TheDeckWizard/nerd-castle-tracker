@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nerd Castle - On the Move</title><link rel="icon" href="../nerd_castle_icon.png"><link rel="stylesheet" href="../analytics/style.css"><link rel="stylesheet" href="../analytics/style-analytics.css"></head>
+<body><header><div class="brand"><img class="logo" src="../nerd_castle_icon.png" width="40" height="40" alt="Nerd Castle"><div class="brand-txt"><h1>On the Move</h1><p class="tagline">The Deck Wizard · Private Tracker</p><small id="upd">Loading...</small></div></div>
+<nav><a href="../">Deck tracker</a><a href="../analytics/">Card analytics</a><a href="../on-the-move/" class="on">On the Move</a><a href="../news/">News of the Realm</a><a href="../sdd/">Server Deck Design</a></nav></header>
+<main><div id="totals" class="hero-ana"></div>
+<div class="dims" id="otm-tabs"><button class="on" data-t="f150">First 150 Games Progress</button><button data-t="hot">Hot Decks</button><button data-t="prices">Drastic Price Changes</button><button data-t="newc">New Cards Being Tested (7d)</button></div>
+<div id="otm-body"></div></main>
+<footer class="site-foot"><img class="logo sm" src="../nerd_castle_icon.png" width="28" height="28" alt=""><div><b>Nerd Castle</b> · On the Move (Private Tracker)</div></footer>
+<script>
+function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",""":"&quot;"}[c]));}
+fetch("data.json").then(r=>r.json()).then(d=>{
+  document.getElementById("upd").textContent="Updated "+d.updated+" (auto-refreshes every 15 min)";
+  var tv=d.tested_vs_untested;
+  document.getElementById("totals").innerHTML="<div><h2>Magic Cards Tested vs Untested</h2><p><b>"+tv.tested.toLocaleString()+"</b> tested · <b>"+tv.untested.toLocaleString()+"</b> untested · <b>"+tv.total_commander_legal.toLocaleString()+"</b> Commander-legal cards ("+tv.pct_tested+"% tested) · <b>"+d.new_cards_7d.length+"</b> brand-new cards entered testing in the past 7 days.</p></div>";
+  var body=document.getElementById("otm-body");
+  function show(t){
+    if(t==="f150"){
+      var r=d.first_150.map(x=>"<tr><td>"+esc(x.name)+" <small class=muted>("+esc(x.key)+")</small></td><td>B"+esc(x.bracket??"-")+"</td><td>"+x.games_150+" / 150 ("+x.pct_complete+"%)</td><td>"+x.wr_150+"%</td><td>"+(x.wr_1_50??"-")+"% / "+(x.wr_51_100??"-")+"% / "+(x.wr_101_150??"-")+"%</td><td>"+x.mixed_games+"</td></tr>").join("");
+      body.innerHTML="<h3>First 150 Counted Games Progress ("+d.first_150.length+" decks)</h3><p class=muted>Baseline counted games only (no timeouts, crashes, @ seats, or unknowns). Trajectory shows WR for games 1-50 / 51-100 / 101-150.</p><div class=tw><table><tr><th>Deck</th><th>Bracket</th><th>Progress</th><th>First-150 WR</th><th>1-50 / 51-100 / 101-150</th><th>Mixed-B</th></tr>"+r+"</table></div>";
+    } else if(t==="hot"){
+      var r=d.hot_decks.map(x=>"<tr><td>"+esc(x.name)+" <small class=muted>("+esc(x.key)+")</small></td><td>B"+esc(x.bracket??"-")+"</td><td>"+x.games+"</td><td>"+x.wr_earlier+"% -> <b>"+x.wr_recent+"%</b></td><td style='color:#4ade80'>+"+x.delta+" pts</td><td>"+esc(x.why)+"</td></tr>").join("");
+      body.innerHTML="<h3>Hot Decks Moving Up ("+d.hot_decks.length+")</h3><p class=muted>Decks with >=100 counted games whose last 50 counted games are +3.0 pts or higher vs earlier baseline.</p><div class=tw><table><tr><th>Deck</th><th>Bracket</th><th>Games</th><th>WR Shift</th><th>Delta</th><th>Why (Data-Grounded)</th></tr>"+(r||"<tr><td colspan=6>No hot decks meeting threshold right now.</td></tr>")+"</table></div>";
+    } else if(t==="prices"){
+      var r=d.price_movers.map(x=>"<tr><td><a target=_blank rel=noopener href='https://scryfall.com/search?q=!""+encodeURIComponent(x.name)+""'>"+esc(x.name)+"</a></td><td>$"+x.old.toFixed(2)+" -> <b>$"+x.new.toFixed(2)+"</b></td><td style='color:"+(x.delta>0?"#4ade80":"#f87171")+"'>"+(x.delta>0?"+":"")+x.pct+"% ($"+(x.delta>0?"+":"")+x.delta.toFixed(2)+")</td><td>"+esc(x.snap_from)+" -> "+esc(x.snap_to)+"</td><td>"+esc(x.why)+"</td></tr>").join("");
+      body.innerHTML="<h3>Drastic Card Price Changes ("+d.price_movers.length+")</h3><p class=muted>Card Kingdom snapshot moves >=25% or >=$8 (cards >=$3).</p><div class=tw><table><tr><th>Card</th><th>Price</th><th>Change</th><th>Window</th><th>Why</th></tr>"+(r||"<tr><td colspan=5>No drastic price moves in latest snapshot pair.</td></tr>")+"</table></div>";
+    } else if(t==="newc"){
+      var r=d.new_cards_7d.map(x=>"<tr><td><a target=_blank rel=noopener href='https://scryfall.com/search?q=!""+encodeURIComponent(x.name)+""'>"+esc(x.name)+"</a></td><td>"+esc(x.first_seen)+"</td><td>"+x.deck_count+"</td><td>"+esc((x.decks||[]).join(", "))+"</td></tr>").join("");
+      body.innerHTML="<h3>New Cards Being Tested (Past 7 Days: "+d.new_cards_7d.length+")</h3><p class=muted>Every card never tested before that entered testing in the last 7 days, regardless of game count.</p><div class=tw><table><tr><th>Card</th><th>First Tested</th><th>Decks</th><th>Entered Via</th></tr>"+(r||"<tr><td colspan=4>No brand-new cards entered testing in the last 7 days.</td></tr>")+"</table></div>";
+    }
+  }
+  document.getElementById("otm-tabs").addEventListener("click",e=>{var b=e.target.closest("button[data-t]");if(!b)return;document.querySelectorAll("#otm-tabs button").forEach(x=>x.classList.toggle("on",x===b));show(b.dataset.t);});
+  show("f150");
+});</script></body></html>
