@@ -1,10 +1,10 @@
 {
- "ts": "2026-11-28T20:09:06-0500",
+ "ts": "2026-12-18T18:17:49-0500",
  "source": "existing",
- "cards": 35776,
- "owned_nonzero": 6454,
- "in_decks": 5209,
- "tested": 3455,
+ "cards": 35892,
+ "owned_nonzero": 6462,
+ "in_decks": 5218,
+ "tested": 9101,
  "shard_size": 500,
  "shards": [
   {
@@ -17,426 +17,426 @@
    "file": "s001.json",
    "count": 500,
    "from": "Ainok Survivalist",
-   "to": "Angelic Gift"
+   "to": "Angelic Exaltation"
   },
   {
    "file": "s002.json",
    "count": 500,
-   "from": "Angelic Guardian",
-   "to": "Armory Automaton"
+   "from": "Angelic Favor",
+   "to": "Armored Whirl Turtle"
   },
   {
    "file": "s003.json",
    "count": 500,
-   "from": "Armory Guard",
-   "to": "Awesome Presence"
+   "from": "Armored Wolf-Rider",
+   "to": "Awakening Zone"
   },
   {
    "file": "s004.json",
    "count": 500,
-   "from": "Awestruck Cygnet",
-   "to": "Beanstalk Giant // Fertile Footsteps"
+   "from": "Awe for the Guilds",
+   "to": "Beacon of Unrest"
   },
   {
    "file": "s005.json",
    "count": 500,
-   "from": "Beanstalk Wurm // Plant Beans",
-   "to": "Blighted Woodland"
+   "from": "Beaming Defiance",
+   "to": "Blighted Fen"
   },
   {
    "file": "s006.json",
    "count": 500,
-   "from": "Blightning",
-   "to": "Born to Drive"
+   "from": "Blighted Gorge",
+   "to": "Borg Cube"
   },
   {
    "file": "s007.json",
    "count": 500,
-   "from": "Borne Upon a Wind",
-   "to": "Burn Bright"
+   "from": "Borg Incursion",
+   "to": "Buried Treasure"
   },
   {
    "file": "s008.json",
    "count": 500,
-   "from": "Burn Down the House",
-   "to": "Cat Warriors"
+   "from": "Burlfist Oak",
+   "to": "Castle Sengir"
   },
   {
    "file": "s009.json",
    "count": 500,
-   "from": "Cat-Gator",
-   "to": "Chime of Night"
+   "from": "Castle Vantress",
+   "to": "Chill"
   },
   {
    "file": "s010.json",
    "count": 500,
-   "from": "Chimeric Coils",
-   "to": "Collective Brutality"
+   "from": "Chill Haunting",
+   "to": "Coldsteel Heart"
   },
   {
    "file": "s011.json",
    "count": 500,
-   "from": "Collective Defiance",
-   "to": "Courageous"
+   "from": "Colfenor's Plans",
+   "to": "Counterlash"
   },
   {
    "file": "s012.json",
    "count": 500,
-   "from": "Courageous Goblin",
-   "to": "Cursed Scroll"
+   "from": "Countermand",
+   "to": "Curse-Marred Demon"
   },
   {
    "file": "s013.json",
    "count": 500,
-   "from": "Cursed Totem",
-   "to": "Deathbloom Thallid"
+   "from": "Cursebound Witch",
+   "to": "Death's Caress"
   },
   {
    "file": "s014.json",
    "count": 500,
-   "from": "Deathbonnet Sprout // Deathbonnet Hulk",
-   "to": "Diamond Faerie"
+   "from": "Death's Duet",
+   "to": "Devout Monk"
   },
   {
    "file": "s015.json",
    "count": 500,
-   "from": "Diamond Faerie Avatar",
-   "to": "Draconic Intervention"
+   "from": "Devout Witness",
+   "to": "Dr. Joseph M'Benga"
   },
   {
    "file": "s016.json",
    "count": 500,
-   "from": "Draconic Lore",
-   "to": "Dwarven Hold"
+   "from": "Dr. Julius Jumblemorph",
+   "to": "Duty-Bound Dead"
   },
   {
    "file": "s017.json",
    "count": 500,
-   "from": "Dwarven Landslide",
-   "to": "Ember Gale"
+   "from": "Dwalin, Weaponmaster",
+   "to": "Elvish Rejuvenator"
   },
   {
    "file": "s018.json",
    "count": 500,
-   "from": "Ember Hauler",
-   "to": "Etherium Astrolabe"
+   "from": "Elvish Scout",
+   "to": "Ether Well"
   },
   {
    "file": "s019.json",
    "count": 500,
-   "from": "Etherium Pteramander",
-   "to": "Fangren Marauder"
+   "from": "Ethercaste Knight",
+   "to": "Fanatical Offering"
   },
   {
    "file": "s020.json",
    "count": 500,
-   "from": "Fangren Pathcutter",
-   "to": "Firebolt"
+   "from": "Fanatical Strength",
+   "to": "Fire Sprites"
   },
   {
    "file": "s021.json",
    "count": 500,
-   "from": "Fireborn Knight",
-   "to": "Fork"
+   "from": "Fire Tempest",
+   "to": "Forge Armor"
   },
   {
    "file": "s022.json",
    "count": 500,
-   "from": "Fork in the Road",
-   "to": "Garbage Elemental"
+   "from": "Forge Boss",
+   "to": "Gamma Grotesque"
   },
   {
    "file": "s023.json",
    "count": 500,
-   "from": "Garbage Elemental",
-   "to": "Gimbal, Gremlin Prodigy"
+   "from": "Ganax, Astral Hunter",
+   "to": "Gilanra, Caller of Wirewood"
   },
   {
    "file": "s024.json",
    "count": 500,
-   "from": "Gimli of the Glittering Caves",
-   "to": "Godo's Irregulars"
+   "from": "Gild",
+   "to": "Goblin War Wagon"
   },
   {
    "file": "s025.json",
    "count": 500,
-   "from": "Godo, Bandit Warlord",
-   "to": "Grixis Illusionist"
+   "from": "Goblin Warchief",
+   "to": "Grindstone"
   },
   {
    "file": "s026.json",
    "count": 500,
-   "from": "Grixis Panorama",
-   "to": "Harvest Gwyllion"
+   "from": "Grinning Demon",
+   "to": "Harmonized Trio // Brainstorm"
   },
   {
    "file": "s027.json",
    "count": 500,
-   "from": "Harvest Hand // Scrounged Scythe",
-   "to": "High-Rise Sawjack"
+   "from": "Harmony of Nature",
+   "to": "Hideous End"
   },
   {
    "file": "s028.json",
    "count": 500,
-   "from": "High-Society Hunter",
-   "to": "Hydroponics Architect"
+   "from": "Hideous Laughter",
+   "to": "Hurly-Burly"
   },
   {
    "file": "s029.json",
    "count": 500,
-   "from": "Hydrosurge",
-   "to": "Infirmary Healer // Stream of Life"
+   "from": "Hurr Jackal",
+   "to": "Infernal Tutor"
   },
   {
    "file": "s030.json",
    "count": 500,
-   "from": "Inflame",
-   "to": "Jabari's Influence"
+   "from": "Infernal Vessel",
+   "to": "Ivy Dancer"
   },
   {
    "file": "s031.json",
    "count": 500,
-   "from": "Jabs, Mistress of Mockery",
-   "to": "Kami of the Palace Fields"
+   "from": "Ivy Elemental",
+   "to": "Kalemne's Captain"
   },
   {
    "file": "s032.json",
    "count": 500,
-   "from": "Kami of the Tended Garden",
-   "to": "Kjeldoran Phalanx"
+   "from": "Kalemne, Disciple of Iroas",
+   "to": "Kithkeeper"
   },
   {
    "file": "s033.json",
    "count": 500,
-   "from": "Kjeldoran Pride",
-   "to": "Lashwrithe"
+   "from": "Kithkin Armor",
+   "to": "Landlore Navigator"
   },
   {
    "file": "s034.json",
    "count": 500,
-   "from": "Lassoed by the Law",
-   "to": "Linvala, Shield of Sea Gate"
+   "from": "Landroval, Horizon Witness",
+   "to": "Liliana's Standard Bearer"
   },
   {
    "file": "s035.json",
    "count": 500,
-   "from": "Linvala, the Preserver",
-   "to": "Mabel, Valley Hero"
+   "from": "Liliana's Steward",
+   "to": "Luxior and Shadowspear"
   },
   {
    "file": "s036.json",
    "count": 500,
-   "from": "Macabre Mockery",
-   "to": "Martyr for the Cause"
+   "from": "Luxior, Giada's Gift",
+   "to": "Markov Dreadknight"
   },
   {
    "file": "s037.json",
    "count": 500,
-   "from": "Martyr of Ashes",
-   "to": "Might of Alara"
+   "from": "Markov Enforcer",
+   "to": "Miasma Demon"
   },
   {
    "file": "s038.json",
    "count": 500,
-   "from": "Might of Murasa",
-   "to": "Molten Blast"
+   "from": "Miasmic Mummy",
+   "to": "Mogg Jailer"
   },
   {
    "file": "s039.json",
    "count": 500,
-   "from": "Molten Collapse",
-   "to": "Myr Retriever"
+   "from": "Mogg Maniac",
+   "to": "My Laughter Echoes"
   },
   {
    "file": "s040.json",
    "count": 500,
-   "from": "Myr Scrapling",
-   "to": "Night of Souls' Betrayal"
+   "from": "My Precious // Allure of Power",
+   "to": "Next of Kin"
   },
   {
    "file": "s041.json",
    "count": 500,
-   "from": "Night of the Flying Merfolk",
-   "to": "Oculus Whelp"
+   "from": "Nexus Mentality",
+   "to": "Oblivion's Hunger"
   },
   {
    "file": "s042.json",
    "count": 500,
-   "from": "Oddly Uneven",
-   "to": "Outland Boar"
+   "from": "Oblivious Bookworm",
+   "to": "Orzhov Pontiff"
   },
   {
    "file": "s043.json",
    "count": 500,
-   "from": "Outland Colossus",
-   "to": "Person of Interest"
+   "from": "Orzhov Racketeers",
+   "to": "Penumbra Bobcat"
   },
   {
    "file": "s044.json",
    "count": 500,
-   "from": "Personal Decoy",
-   "to": "Pointy Finger of Doom"
+   "from": "Penumbra Kavu",
+   "to": "Plasmancer"
   },
   {
    "file": "s045.json",
    "count": 500,
-   "from": "Poised Practitioner",
-   "to": "Prowling Pangolin"
+   "from": "Plate Armor",
+   "to": "Prophet of the Planeswalker"
   },
   {
    "file": "s046.json",
    "count": 500,
-   "from": "Prowling Serpopard",
-   "to": "Rain of Rust"
+   "from": "Prophet of the Scarab",
+   "to": "Rafter Demon"
   },
   {
    "file": "s047.json",
    "count": 500,
-   "from": "Rain of Salt",
-   "to": "Recommission"
+   "from": "Rag Dealer",
+   "to": "Rebellious"
   },
   {
    "file": "s048.json",
    "count": 500,
-   "from": "Recon Craft Theta",
-   "to": "Reweave"
+   "from": "Rebellious Captives",
+   "to": "Return to the Ranks"
   },
   {
    "file": "s049.json",
    "count": 500,
-   "from": "Rewind",
-   "to": "Roots of Life"
+   "from": "Return to the Sewers",
+   "to": "Roku"
   },
   {
    "file": "s050.json",
    "count": 500,
-   "from": "Roots of Wisdom",
-   "to": "Sanar, Unfinished Genius // Wild Idea"
+   "from": "Roku's Mastery",
+   "to": "Sakashima's Will"
   },
   {
    "file": "s051.json",
    "count": 500,
-   "from": "Sanctified Charge",
-   "to": "Screaming Shield"
+   "from": "Sakiko, Mother of Summer",
+   "to": "Scornful Aether-Lich"
   },
   {
    "file": "s052.json",
    "count": 500,
-   "from": "Screaming Swarm",
-   "to": "Setessan Griffin"
+   "from": "Scornful Egotist",
+   "to": "Serene Steward"
   },
   {
    "file": "s053.json",
    "count": 500,
-   "from": "Setessan Oathsworn",
-   "to": "Sibilant Spirit"
+   "from": "Serene Sunset",
+   "to": "Shower of Arrows"
   },
   {
    "file": "s054.json",
    "count": 500,
-   "from": "Sibling Rivalry",
-   "to": "Skyknight Vanguard"
+   "from": "Shower of Coals",
+   "to": "Skull Prophet"
   },
   {
    "file": "s055.json",
    "count": 500,
-   "from": "Skylasher",
-   "to": "Soratami Mindsweeper"
+   "from": "Skull Raid",
+   "to": "Solitary Cell"
   },
   {
    "file": "s056.json",
    "count": 500,
-   "from": "Soratami Mirror-Guard",
-   "to": "Spire Mechcycle"
+   "from": "Solitary Confinement",
+   "to": "Spider-Woman, Secret Agent"
   },
   {
    "file": "s057.json",
    "count": 500,
-   "from": "Spire Monitor",
-   "to": "Steppe Glider"
+   "from": "Spider-Woman, Stunning Savior",
+   "to": "Steadfast Sentry"
   },
   {
    "file": "s058.json",
    "count": 500,
-   "from": "Steppe Lynx",
-   "to": "Summer Bloom"
+   "from": "Steadfast Unicorn",
+   "to": "Sublime Exhalation"
   },
   {
    "file": "s059.json",
    "count": 500,
-   "from": "Summit Apes",
-   "to": "Systems Override"
+   "from": "Submerge",
+   "to": "Sylvan Library"
   },
   {
    "file": "s060.json",
    "count": 500,
-   "from": "Sythis, Harvest's Hand",
-   "to": "Ten Wizards Mountain"
+   "from": "Sylvan Messenger",
+   "to": "Tempest Drake"
   },
   {
    "file": "s061.json",
    "count": 500,
-   "from": "Tenacious",
-   "to": "The Legend of Kyoshi // Avatar Kyoshi"
+   "from": "Tempest Efreet",
+   "to": "The Frightful Four"
   },
   {
    "file": "s062.json",
    "count": 500,
-   "from": "The Legend of Roku // Avatar Roku",
-   "to": "Threadbind Clique // Rip the Seams"
+   "from": "The Fugitive Doctor",
+   "to": "Thornweald Archer"
   },
   {
    "file": "s063.json",
    "count": 500,
-   "from": "Threads of Disloyalty",
-   "to": "Tornado"
+   "from": "Thornwind Faeries",
+   "to": "Tomakul Scrapsmith"
   },
   {
    "file": "s064.json",
    "count": 500,
-   "from": "Tornado Elemental",
-   "to": "Turbo-Thwacking Auto-Hammer"
+   "from": "Tomb Blade",
+   "to": "Troll Negotiations"
   },
   {
    "file": "s065.json",
    "count": 500,
-   "from": "Turbocharged Escape",
-   "to": "Unruly Catapult"
+   "from": "Troll of Khazad-d\u00fbm",
+   "to": "Unending Whisper"
   },
   {
    "file": "s066.json",
    "count": 500,
-   "from": "Unruly Krasis",
-   "to": "Verdant Eidolon"
+   "from": "Unerring Sling",
+   "to": "Vega, the Watcher"
   },
   {
    "file": "s067.json",
    "count": 500,
-   "from": "Verdant Embrace",
-   "to": "Voltaic Brawler"
+   "from": "Vegetation Abomination",
+   "to": "Vodalian Mystic"
   },
   {
    "file": "s068.json",
    "count": 500,
-   "from": "Voltaic Construct",
-   "to": "Way of the Wildspeaker"
+   "from": "Vodalian Serpent",
+   "to": "Warship Scout"
   },
   {
    "file": "s069.json",
    "count": 500,
-   "from": "Wayfarer's Bauble",
-   "to": "Winter's Night"
+   "from": "Warstorm Surge",
+   "to": "Wilson, Majestic Bear"
   },
   {
    "file": "s070.json",
    "count": 500,
-   "from": "Winter's Rest",
-   "to": "You Find a Cursed Idol"
+   "from": "Wilson, Refined Grizzly",
+   "to": "Xira Arien"
   },
   {
    "file": "s071.json",
-   "count": 276,
-   "from": "You Find Some Prisoners",
+   "count": 392,
+   "from": "Xira, the Golden Sting",
    "to": "\u00d3in the Brave"
   }
  ],
