@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-18T18:17:49-0500",
+ "ts": "2026-12-18T18:36:14-0500",
  "source": "existing",
- "cards": 35892,
+ "cards": 35895,
  "owned_nonzero": 6462,
  "in_decks": 5218,
  "tested": 9101,
@@ -131,312 +131,312 @@
    "file": "s020.json",
    "count": 500,
    "from": "Fanatical Strength",
-   "to": "Fire Sprites"
+   "to": "Fire Snake"
   },
   {
    "file": "s021.json",
    "count": 500,
-   "from": "Fire Tempest",
-   "to": "Forge Armor"
+   "from": "Fire Sprites",
+   "to": "Forge Anew"
   },
   {
    "file": "s022.json",
    "count": 500,
-   "from": "Forge Boss",
-   "to": "Gamma Grotesque"
+   "from": "Forge Armor",
+   "to": "Gamekeeper"
   },
   {
    "file": "s023.json",
    "count": 500,
-   "from": "Ganax, Astral Hunter",
-   "to": "Gilanra, Caller of Wirewood"
+   "from": "Gamma Grotesque",
+   "to": "Gilacorn"
   },
   {
    "file": "s024.json",
    "count": 500,
-   "from": "Gild",
-   "to": "Goblin War Wagon"
+   "from": "Gilanra, Caller of Wirewood",
+   "to": "Goblin War Strike"
   },
   {
    "file": "s025.json",
    "count": 500,
-   "from": "Goblin Warchief",
-   "to": "Grindstone"
+   "from": "Goblin War Wagon",
+   "to": "Grinding Station"
   },
   {
    "file": "s026.json",
    "count": 500,
-   "from": "Grinning Demon",
-   "to": "Harmonized Trio // Brainstorm"
+   "from": "Grindstone",
+   "to": "Harmonized Crescendo"
   },
   {
    "file": "s027.json",
    "count": 500,
-   "from": "Harmony of Nature",
-   "to": "Hideous End"
+   "from": "Harmonized Trio // Brainstorm",
+   "to": "Hide in Plain Sight"
   },
   {
    "file": "s028.json",
    "count": 500,
-   "from": "Hideous Laughter",
-   "to": "Hurly-Burly"
+   "from": "Hide on the Ceiling",
+   "to": "Hurloon Shaman"
   },
   {
    "file": "s029.json",
    "count": 500,
-   "from": "Hurr Jackal",
-   "to": "Infernal Tutor"
+   "from": "Hurloon Wrangler",
+   "to": "Infernal Spawn of Infernal Spawn of Evil"
   },
   {
    "file": "s030.json",
    "count": 500,
-   "from": "Infernal Vessel",
-   "to": "Ivy Dancer"
+   "from": "Infernal Tribute",
+   "to": "Ivory Tower"
   },
   {
    "file": "s031.json",
    "count": 500,
-   "from": "Ivy Elemental",
-   "to": "Kalemne's Captain"
+   "from": "Ivorytusk Fortress",
+   "to": "Kaleidoscorch"
   },
   {
    "file": "s032.json",
    "count": 500,
-   "from": "Kalemne, Disciple of Iroas",
-   "to": "Kithkeeper"
+   "from": "Kaleidostone",
+   "to": "Kitesail Scout"
   },
   {
    "file": "s033.json",
    "count": 500,
-   "from": "Kithkin Armor",
-   "to": "Landlore Navigator"
+   "from": "Kitesail Skirmisher",
+   "to": "Landfall"
   },
   {
    "file": "s034.json",
    "count": 500,
-   "from": "Landroval, Horizon Witness",
-   "to": "Liliana's Standard Bearer"
+   "from": "Landfill",
+   "to": "Liliana's Specter"
   },
   {
    "file": "s035.json",
    "count": 500,
-   "from": "Liliana's Steward",
-   "to": "Luxior and Shadowspear"
+   "from": "Liliana's Spoils",
+   "to": "Lux Cannon"
   },
   {
    "file": "s036.json",
    "count": 500,
-   "from": "Luxior, Giada's Gift",
-   "to": "Markov Dreadknight"
+   "from": "Luxa River Shrine",
+   "to": "Markov Blademaster"
   },
   {
    "file": "s037.json",
    "count": 500,
-   "from": "Markov Enforcer",
-   "to": "Miasma Demon"
+   "from": "Markov Crusader",
+   "to": "Mezzio Mugger"
   },
   {
    "file": "s038.json",
    "count": 500,
-   "from": "Miasmic Mummy",
-   "to": "Mogg Jailer"
+   "from": "Miara, Thorn of the Glade",
+   "to": "Mogg Hollows"
   },
   {
    "file": "s039.json",
    "count": 500,
-   "from": "Mogg Maniac",
-   "to": "My Laughter Echoes"
+   "from": "Mogg Infestation",
+   "to": "My Forces Are Innumerable"
   },
   {
    "file": "s040.json",
    "count": 500,
-   "from": "My Precious // Allure of Power",
-   "to": "Next of Kin"
+   "from": "My Genius Knows No Bounds",
+   "to": "News Helicopter"
   },
   {
    "file": "s041.json",
    "count": 500,
-   "from": "Nexus Mentality",
-   "to": "Oblivion's Hunger"
+   "from": "Nexos",
+   "to": "Oblivion Stone"
   },
   {
    "file": "s042.json",
    "count": 500,
-   "from": "Oblivious Bookworm",
-   "to": "Orzhov Pontiff"
+   "from": "Oblivion Strike",
+   "to": "Orzhov Keyrune"
   },
   {
    "file": "s043.json",
    "count": 500,
-   "from": "Orzhov Racketeers",
-   "to": "Penumbra Bobcat"
+   "from": "Orzhov Locket",
+   "to": "Pentarch Ward"
   },
   {
    "file": "s044.json",
    "count": 500,
-   "from": "Penumbra Kavu",
-   "to": "Plasmancer"
+   "from": "Pentavus",
+   "to": "Plasma Elemental"
   },
   {
    "file": "s045.json",
    "count": 500,
-   "from": "Plate Armor",
-   "to": "Prophet of the Planeswalker"
+   "from": "Plasma Jockey",
+   "to": "Prophet of Kruphix"
   },
   {
    "file": "s046.json",
    "count": 500,
-   "from": "Prophet of the Scarab",
-   "to": "Rafter Demon"
+   "from": "Prophet of the Peak",
+   "to": "Rafiq of the Many"
   },
   {
    "file": "s047.json",
    "count": 500,
-   "from": "Rag Dealer",
-   "to": "Rebellious"
+   "from": "Raft Security Officer",
+   "to": "Rebelling"
   },
   {
    "file": "s048.json",
    "count": 500,
-   "from": "Rebellious Captives",
-   "to": "Return to the Ranks"
+   "from": "Rebellion of the Flamekin",
+   "to": "Return to the Earth"
   },
   {
    "file": "s049.json",
    "count": 500,
-   "from": "Return to the Sewers",
-   "to": "Roku"
+   "from": "Return to the Light Realms",
+   "to": "Roilmage's Trick"
   },
   {
    "file": "s050.json",
    "count": 500,
-   "from": "Roku's Mastery",
-   "to": "Sakashima's Will"
+   "from": "Rok-Tahk, Budding Scientist",
+   "to": "Sakashima's Protege"
   },
   {
    "file": "s051.json",
    "count": 500,
-   "from": "Sakiko, Mother of Summer",
-   "to": "Scornful Aether-Lich"
+   "from": "Sakashima's Student",
+   "to": "Scorn-Blade Berserker"
   },
   {
    "file": "s052.json",
    "count": 500,
-   "from": "Scornful Egotist",
-   "to": "Serene Steward"
+   "from": "Scorned Villager // Moonscarred Werewolf",
+   "to": "Serene Remembrance"
   },
   {
    "file": "s053.json",
    "count": 500,
-   "from": "Serene Sunset",
-   "to": "Shower of Arrows"
+   "from": "Serene Sleuth",
+   "to": "Showdown of the Skalds"
   },
   {
    "file": "s054.json",
    "count": 500,
-   "from": "Shower of Coals",
-   "to": "Skull Prophet"
+   "from": "Showdown of the Supers",
+   "to": "Skull of Orm"
   },
   {
    "file": "s055.json",
    "count": 500,
-   "from": "Skull Raid",
-   "to": "Solitary Cell"
+   "from": "Skull of Ramos",
+   "to": "Solidarity of Heroes"
   },
   {
    "file": "s056.json",
    "count": 500,
-   "from": "Solitary Confinement",
-   "to": "Spider-Woman, Secret Agent"
+   "from": "Solitary Camel",
+   "to": "Spider-UK"
   },
   {
    "file": "s057.json",
    "count": 500,
-   "from": "Spider-Woman, Stunning Savior",
-   "to": "Steadfast Sentry"
+   "from": "Spider-Verse",
+   "to": "Steadfast Guard"
   },
   {
    "file": "s058.json",
    "count": 500,
-   "from": "Steadfast Unicorn",
-   "to": "Sublime Exhalation"
+   "from": "Steadfast Paladin",
+   "to": "Subjugator Angel"
   },
   {
    "file": "s059.json",
    "count": 500,
-   "from": "Submerge",
-   "to": "Sylvan Library"
+   "from": "Sublime Archangel",
+   "to": "Sylvan Caryatid"
   },
   {
    "file": "s060.json",
    "count": 500,
-   "from": "Sylvan Messenger",
-   "to": "Tempest Drake"
+   "from": "Sylvan Echoes",
+   "to": "Tempest Angler"
   },
   {
    "file": "s061.json",
    "count": 500,
-   "from": "Tempest Efreet",
-   "to": "The Frightful Four"
+   "from": "Tempest Caller",
+   "to": "The Fourteenth Doctor"
   },
   {
    "file": "s062.json",
    "count": 500,
-   "from": "The Fugitive Doctor",
-   "to": "Thornweald Archer"
+   "from": "The Fourth Doctor",
+   "to": "Thorntooth Witch"
   },
   {
    "file": "s063.json",
    "count": 500,
-   "from": "Thornwind Faeries",
-   "to": "Tomakul Scrapsmith"
+   "from": "Thornvault Forager",
+   "to": "Tom, Bert, and William"
   },
   {
    "file": "s064.json",
    "count": 500,
-   "from": "Tomb Blade",
-   "to": "Troll Negotiations"
+   "from": "Tomakul Honor Guard",
+   "to": "Troi, Winging It"
   },
   {
    "file": "s065.json",
    "count": 500,
-   "from": "Troll of Khazad-d\u00fbm",
-   "to": "Unending Whisper"
+   "from": "Trokin High Guard",
+   "to": "Unearthly Blizzard"
   },
   {
    "file": "s066.json",
    "count": 500,
-   "from": "Unerring Sling",
-   "to": "Vega, the Watcher"
+   "from": "Uneasy Alliance",
+   "to": "Vedalken Plotter"
   },
   {
    "file": "s067.json",
    "count": 500,
-   "from": "Vegetation Abomination",
-   "to": "Vodalian Mystic"
+   "from": "Vedalken Shackles",
+   "to": "Vodalian Mage"
   },
   {
    "file": "s068.json",
    "count": 500,
-   "from": "Vodalian Serpent",
-   "to": "Warship Scout"
+   "from": "Vodalian Merchant",
+   "to": "Warriors of Wakanda"
   },
   {
    "file": "s069.json",
    "count": 500,
-   "from": "Warstorm Surge",
-   "to": "Wilson, Majestic Bear"
+   "from": "Warriors' Lesson",
+   "to": "Wilson, Ardent Bear"
   },
   {
    "file": "s070.json",
    "count": 500,
-   "from": "Wilson, Refined Grizzly",
-   "to": "Xira Arien"
+   "from": "Wilson, Bear Comrade",
+   "to": "Xho Cai, Flickering Talon"
   },
   {
    "file": "s071.json",
-   "count": 392,
-   "from": "Xira, the Golden Sting",
+   "count": 395,
+   "from": "Xiahou Dun, the One-Eyed",
    "to": "\u00d3in the Brave"
   }
  ],
