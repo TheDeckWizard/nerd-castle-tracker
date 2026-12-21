@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nerd Castle - Card Rankings</title><link rel="icon" href="../nerd_castle_icon.png"><link rel="stylesheet" href="../analytics/style.css"><link rel="stylesheet" href="../analytics/style-analytics.css">
+<style>
+.cr-filters{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px;margin:10px 0}
+.cr-filters fieldset{border:1px solid #2a3140;border-radius:8px;padding:6px 8px;margin:0;min-width:0}
+.cr-filters legend{font-size:12px;color:#9fb0c8;padding:0 4px}
+.cr-filters input[type=search],.cr-filters input[type=number],.cr-filters input[type=text],.cr-filters select{width:100%;box-sizing:border-box;background:#0d1117;color:#e6edf3;border:1px solid #30363d;border-radius:6px;padding:4px 6px}
+.chips{display:flex;flex-wrap:wrap;gap:4px}
+.chips label{font-size:12px;border:1px solid #30363d;border-radius:12px;padding:1px 7px;cursor:pointer;user-select:none}
+.chips label.on{background:#1f6feb;border-color:#1f6feb;color:#fff}
+.chips input{display:none}
+.scrollchips{max-height:110px;overflow:auto}
+.cr-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}
+.cr-bar button,.deckpanel button,.detail button{background:#21262d;color:#e6edf3;border:1px solid #30363d;border-radius:6px;padding:4px 10px;cursor:pointer}
+button.primary{background:#238636!important;border-color:#2ea043!important}
+table.cr td,table.cr th{padding:3px 6px;font-size:13px;white-space:nowrap}
+table.cr th{cursor:pointer;position:sticky;top:0;background:#11161d}
+a.cardlink{cursor:pointer;color:#79c0ff;text-decoration:none}
+a.cardlink:hover{text-decoration:underline}
+.tier{font-weight:700;border-radius:4px;padding:0 5px}
+.tS{background:#f2c94c;color:#000}.tA{background:#9b59b6;color:#fff}.tB{background:#2f80ed;color:#fff}.tC{background:#27ae60;color:#fff}.tD{background:#7f8c8d;color:#fff}.tF{background:#3b3f45;color:#ccc}
+.tag{display:inline-block;font-size:11px;border:1px solid #30363d;border-radius:10px;padding:0 6px;margin:1px}
+.gc{color:#f2c94c}.warn{color:#f0883e}
+#deckpanel{position:fixed;right:0;top:0;bottom:0;width:min(420px,95vw);background:#0d1117;border-left:1px solid #30363d;z-index:50;padding:12px;overflow:auto;box-shadow:-4px 0 16px #0008;display:none}
+#deckpanel.open{display:block}
+#deckpanel ul{list-style:none;padding:0;margin:4px 0}
+#deckpanel li{display:flex;justify-content:space-between;gap:6px;font-size:13px;padding:1px 0}
+.mana{font-family:monospace;font-size:12px}
+.kv{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:6px}
+.kv div{background:#11161d;border:1px solid #21262d;border-radius:6px;padding:6px 8px}
+.kv small{display:block;color:#9fb0c8}
+.oracle{white-space:pre-wrap;background:#11161d;border:1px solid #21262d;border-radius:6px;padding:8px}
+.pager{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:6px 0}
+</style></head>
+<body><header><div class="brand"><img class="logo" src="../nerd_castle_icon.png" width="40" height="40" alt="Nerd Castle"><div class="brand-txt"><h1>Card Rankings</h1><p class="tagline">The Deck Wizard · Private Tracker</p><small id="upd">Loading…</small></div></div>
+<nav><a href="../">Decks</a><a href="../#testing-status">Testing Status</a><a href="../analytics/">Card analytics</a><a href="../card-rankings/" class="on">Card Rankings</a><a href="../on-the-move/">On the Move</a><a href="../news/">News of the Realm</a><a href="../#deckbuilder">Deck builder</a></nav></header>
+<main id="main"><p class="muted">Loading card rankings…</p></main>
+<aside id="deckpanel" aria-label="Working deck list"></aside>
+<footer class="site-foot"><img class="logo sm" src="../nerd_castle_icon.png" width="28" height="28" alt=""><div><b>Nerd Castle</b> · Card Rankings (Private Tracker)</div></footer>
+<script src="card-rankings.js"></script></body></html>
