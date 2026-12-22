@@ -1,7 +1,8 @@
 // Possible modification of: Auntie Ool, Cursewretch (My Active Decks)
-// Test key: A_a02_B3   generated 2026-12-22T13:44:53-0500
+// Test key: A_a02_B3@i026   generated 2026-12-22T14:07:42-0500
 // Bracket 3 copy vs your list: in sheoldred, whispering one, darksteel angel; out sol ring, contagion clasp
-// Status: testing  pass 1  candidates tested 25
+// Accepted swap: OUT Morbid Opportunist / IN Selvala, Heart of the Wilds  (+7.4 pts over A_a02_B3, 95% CI +1.7 to +13.1, 282 games)
+// Status: testing  pass 2  candidates tested 26
 
 // Commander
 1 Auntie Ool, Cursewretch
@@ -64,7 +65,7 @@
 1 Liliana, Dreadhorde General
 1 Looming Spires
 1 Memorial to Folly
-1 Morbid Opportunist
+1 Selvala, Heart of the Wilds
 1 Mountain
 2 Mountain
 1 Mountain
