@@ -1,7 +1,7 @@
 // Possible modification of: Auntie Ool, Cursewretch (My Active Decks)
-// Test key: A_a02_B3   generated 2026-12-21T20:21:35-0500
+// Test key: A_a02_B3   generated 2026-12-21T20:53:12-0500
 // Bracket 3 copy vs your list: in sheoldred, whispering one, darksteel angel; out sol ring, contagion clasp
-// Status: testing  pass 1  candidates tested 18
+// Status: testing  pass 1  candidates tested 19
 
 // Commander
 1 Auntie Ool, Cursewretch
