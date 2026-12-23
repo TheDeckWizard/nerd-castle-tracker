@@ -1,808 +1,808 @@
 {
- "snapshot_date": "2026-12-22T04:15",
- "previous_snapshot": "2026-12-21T04:15",
+ "snapshot_date": "2026-12-23T04:15",
+ "previous_snapshot": "2026-12-22T04:15",
  "risers": [
   {
-   "name": "Regal Force",
-   "rank_overall": 3021,
-   "rank_delta": 20261,
-   "score": 51.4,
-   "score_delta": 22.4,
-   "forge_casts": 118
+   "name": "Malamet Veteran",
+   "rank_overall": 11472,
+   "rank_delta": 16652,
+   "score": 37.0,
+   "score_delta": 11.6,
+   "forge_casts": 70
   },
   {
-   "name": "Emeria's Call // Emeria, Shattered Skyclave",
-   "rank_overall": 5737,
-   "rank_delta": 16318,
-   "score": 45.0,
-   "score_delta": 15.1,
-   "forge_casts": 46
+   "name": "Bygone Colossus",
+   "rank_overall": 14217,
+   "rank_delta": 16584,
+   "score": 34.7,
+   "score_delta": 12.4,
+   "forge_casts": 70
   },
   {
-   "name": "Sky Hussar",
-   "rank_overall": 3370,
-   "rank_delta": 14544,
-   "score": 50.6,
-   "score_delta": 18.3,
-   "forge_casts": 76
+   "name": "Dollmaker's Shop // Porcelain Gallery",
+   "rank_overall": 12594,
+   "rank_delta": 15746,
+   "score": 36.0,
+   "score_delta": 10.8,
+   "forge_casts": 74
   },
   {
-   "name": "Angel of Suffering",
-   "rank_overall": 7839,
-   "rank_delta": 13722,
-   "score": 41.3,
-   "score_delta": 11.0,
+   "name": "Defiler of Faith",
+   "rank_overall": 6728,
+   "rank_delta": 15628,
+   "score": 43.4,
+   "score_delta": 13.7,
    "forge_casts": 54
   },
   {
-   "name": "Defiler of Vigor",
-   "rank_overall": 2365,
-   "rank_delta": 12812,
-   "score": 53.0,
-   "score_delta": 19.0,
-   "forge_casts": 107
+   "name": "Felidar Savior",
+   "rank_overall": 7551,
+   "rank_delta": 14683,
+   "score": 42.0,
+   "score_delta": 12.2,
+   "forge_casts": 79
   },
   {
-   "name": "Trailblazing Historian",
-   "rank_overall": 7341,
-   "rank_delta": 10607,
-   "score": 42.2,
+   "name": "Ironpaw Aspirant",
+   "rank_overall": 3738,
+   "rank_delta": 11688,
+   "score": 49.9,
+   "score_delta": 16.0,
+   "forge_casts": 82
+  },
+  {
+   "name": "Ugin's Nexus",
+   "rank_overall": 10700,
+   "rank_delta": 11660,
+   "score": 37.7,
+   "score_delta": 8.0,
+   "forge_casts": 79
+  },
+  {
+   "name": "Rabble Rousing",
+   "rank_overall": 10792,
+   "rank_delta": 9491,
+   "score": 37.6,
+   "score_delta": 6.6,
+   "forge_casts": 54
+  },
+  {
+   "name": "Malamet Brawler",
+   "rank_overall": 7336,
+   "rank_delta": 9343,
+   "score": 42.4,
+   "score_delta": 9.3,
+   "forge_casts": 68
+  },
+  {
+   "name": "Anthem of Champions",
+   "rank_overall": 2397,
+   "rank_delta": 9226,
+   "score": 53.1,
+   "score_delta": 16.4,
+   "forge_casts": 72
+  },
+  {
+   "name": "Woodland Bellower",
+   "rank_overall": 12387,
+   "rank_delta": 9186,
+   "score": 36.2,
+   "score_delta": 5.9,
+   "forge_casts": 53
+  },
+  {
+   "name": "Kutzil's Flanker",
+   "rank_overall": 6919,
+   "rank_delta": 8314,
+   "score": 43.1,
+   "score_delta": 9.1,
+   "forge_casts": 77
+  },
+  {
+   "name": "Renata, Called to the Hunt",
+   "rank_overall": 6606,
+   "rank_delta": 8000,
+   "score": 43.6,
+   "score_delta": 9.2,
+   "forge_casts": 76
+  },
+  {
+   "name": "Ancient Gold Dragon",
+   "rank_overall": 6320,
+   "rank_delta": 7453,
+   "score": 44.1,
+   "score_delta": 9.1,
+   "forge_casts": 48
+  },
+  {
+   "name": "Darksteel Axe",
+   "rank_overall": 4459,
+   "rank_delta": 7384,
+   "score": 48.1,
+   "score_delta": 11.5,
+   "forge_casts": 63
+  },
+  {
+   "name": "Leonin Vanguard",
+   "rank_overall": 4198,
+   "rank_delta": 7361,
+   "score": 48.8,
+   "score_delta": 12.0,
+   "forge_casts": 73
+  },
+  {
+   "name": "Warden of the Grove",
+   "rank_overall": 2493,
+   "rank_delta": 7167,
+   "score": 52.8,
+   "score_delta": 14.0,
+   "forge_casts": 70
+  },
+  {
+   "name": "Toby, Beastie Befriender",
+   "rank_overall": 6339,
+   "rank_delta": 6921,
+   "score": 44.1,
+   "score_delta": 8.7,
+   "forge_casts": 58
+  },
+  {
+   "name": "Hamza, Guardian of Arashin",
+   "rank_overall": 8075,
+   "rank_delta": 6826,
+   "score": 41.1,
+   "score_delta": 6.9,
+   "forge_casts": 125
+  },
+  {
+   "name": "Shared Summons",
+   "rank_overall": 7823,
+   "rank_delta": 6786,
+   "score": 41.5,
+   "score_delta": 7.1,
+   "forge_casts": 63
+  },
+  {
+   "name": "Sigil of Distinction",
+   "rank_overall": 3460,
+   "rank_delta": 6564,
+   "score": 50.6,
+   "score_delta": 12.2,
+   "forge_casts": 79
+  },
+  {
+   "name": "Bone Saw",
+   "rank_overall": 2906,
+   "rank_delta": 5624,
+   "score": 51.7,
+   "score_delta": 11.4,
+   "forge_casts": 87
+  },
+  {
+   "name": "Omen of the Dead",
+   "rank_overall": 1984,
+   "rank_delta": 5562,
+   "score": 54.4,
+   "score_delta": 12.6,
+   "forge_casts": 116
+  },
+  {
+   "name": "Treacherous Blessing",
+   "rank_overall": 6809,
+   "rank_delta": 5175,
+   "score": 43.3,
+   "score_delta": 6.8,
+   "forge_casts": 61
+  },
+  {
+   "name": "Cliffhaven Kitesail",
+   "rank_overall": 3994,
+   "rank_delta": 5117,
+   "score": 49.2,
+   "score_delta": 9.7,
+   "forge_casts": 83
+  },
+  {
+   "name": "Archangel",
+   "rank_overall": 17876,
+   "rank_delta": 4970,
+   "score": 32.4,
+   "score_delta": 3.0,
+   "forge_casts": 70
+  },
+  {
+   "name": "Hare Apparent",
+   "rank_overall": 4215,
+   "rank_delta": 4812,
+   "score": 48.7,
+   "score_delta": 9.1,
+   "forge_casts": 78
+  },
+  {
+   "name": "Spidersilk Net",
+   "rank_overall": 4683,
+   "rank_delta": 4670,
+   "score": 47.5,
+   "score_delta": 8.3,
+   "forge_casts": 76
+  },
+  {
+   "name": "Lapse of Certainty",
+   "rank_overall": 7129,
+   "rank_delta": 4656,
+   "score": 42.7,
+   "score_delta": 6.1,
+   "forge_casts": 61
+  },
+  {
+   "name": "Howling Golem",
+   "rank_overall": 6398,
+   "rank_delta": 4618,
+   "score": 44.0,
+   "score_delta": 6.7,
+   "forge_casts": 65
+  },
+  {
+   "name": "Parting Gust",
+   "rank_overall": 2342,
+   "rank_delta": 4506,
+   "score": 53.2,
+   "score_delta": 10.3,
+   "forge_casts": 76
+  },
+  {
+   "name": "Trusty Machete",
+   "rank_overall": 9805,
+   "rank_delta": 4337,
+   "score": 38.8,
+   "score_delta": 4.0,
+   "forge_casts": 80
+  },
+  {
+   "name": "Kite Shield",
+   "rank_overall": 5882,
+   "rank_delta": 4311,
+   "score": 45.0,
+   "score_delta": 6.8,
+   "forge_casts": 83
+  },
+  {
+   "name": "Exalted Sunborn",
+   "rank_overall": 4854,
+   "rank_delta": 4239,
+   "score": 47.0,
+   "score_delta": 7.5,
+   "forge_casts": 53
+  },
+  {
+   "name": "Over the Edge",
+   "rank_overall": 4657,
+   "rank_delta": 4179,
+   "score": 47.6,
+   "score_delta": 7.7,
+   "forge_casts": 76
+  },
+  {
+   "name": "Nine-Lives Familiar",
+   "rank_overall": 6776,
+   "rank_delta": 4024,
+   "score": 43.3,
+   "score_delta": 5.8,
+   "forge_casts": 63
+  },
+  {
+   "name": "Bonesplitter",
+   "rank_overall": 5542,
+   "rank_delta": 3994,
+   "score": 45.6,
+   "score_delta": 6.6,
+   "forge_casts": 176
+  },
+  {
+   "name": "Dread Presence",
+   "rank_overall": 4596,
+   "rank_delta": 3925,
+   "score": 47.7,
+   "score_delta": 7.4,
+   "forge_casts": 59
+  },
+  {
+   "name": "The Queen of Dale",
+   "rank_overall": 4416,
+   "rank_delta": 3832,
+   "score": 48.1,
+   "score_delta": 7.4,
+   "forge_casts": 68
+  },
+  {
+   "name": "Decorum Dissertation",
+   "rank_overall": 10787,
+   "rank_delta": 3818,
+   "score": 37.6,
+   "score_delta": 3.2,
+   "forge_casts": 35
+  },
+  {
+   "name": "Clockwork Fox",
+   "rank_overall": 10441,
+   "rank_delta": 3776,
+   "score": 38.0,
+   "score_delta": 3.3,
+   "forge_casts": 60
+  },
+  {
+   "name": "Ultramarines Honour Guard",
+   "rank_overall": 2777,
+   "rank_delta": 3614,
+   "score": 52.1,
+   "score_delta": 8.3,
+   "forge_casts": 114
+  },
+  {
+   "name": "Helpful Hunter",
+   "rank_overall": 1502,
+   "rank_delta": 3606,
+   "score": 56.1,
    "score_delta": 9.9,
    "forge_casts": 69
   },
   {
-   "name": "Master's Call",
-   "rank_overall": 9943,
-   "rank_delta": 9568,
-   "score": 38.5,
-   "score_delta": 7.1,
-   "forge_casts": 58
+   "name": "Pridemalkin",
+   "rank_overall": 4483,
+   "rank_delta": 3577,
+   "score": 48.0,
+   "score_delta": 7.0,
+   "forge_casts": 115
   },
   {
-   "name": "Threats Undetected",
-   "rank_overall": 1660,
-   "rank_delta": 9310,
-   "score": 55.3,
-   "score_delta": 18.0,
-   "forge_casts": 88
+   "name": "Accorder's Shield",
+   "rank_overall": 3610,
+   "rank_delta": 3438,
+   "score": 50.2,
+   "score_delta": 7.6,
+   "forge_casts": 190
   },
   {
-   "name": "Prowling Serpopard",
-   "rank_overall": 3820,
-   "rank_delta": 9118,
-   "score": 49.4,
-   "score_delta": 13.8,
-   "forge_casts": 101
+   "name": "Hoverguard Sweepers",
+   "rank_overall": 19434,
+   "rank_delta": 3413,
+   "score": 31.5,
+   "score_delta": 2.1,
+   "forge_casts": 71
   },
   {
-   "name": "Quilled Greatwurm",
-   "rank_overall": 2118,
-   "rank_delta": 8930,
-   "score": 53.9,
-   "score_delta": 16.7,
-   "forge_casts": 102
-  },
-  {
-   "name": "Cogworker's Puzzleknot",
-   "rank_overall": 8244,
-   "rank_delta": 8821,
-   "score": 40.8,
-   "score_delta": 7.9,
-   "forge_casts": 74
-  },
-  {
-   "name": "Last March of the Ents",
-   "rank_overall": 9414,
-   "rank_delta": 8617,
+   "name": "Lotleth Giant",
+   "rank_overall": 9551,
+   "rank_delta": 3391,
    "score": 39.1,
-   "score_delta": 6.9,
-   "forge_casts": 32
-  },
-  {
-   "name": "Dreadhound",
-   "rank_overall": 12316,
-   "rank_delta": 8503,
-   "score": 36.2,
-   "score_delta": 5.5,
-   "forge_casts": 37
-  },
-  {
-   "name": "Returned Reveler",
-   "rank_overall": 7268,
-   "rank_delta": 8313,
-   "score": 42.3,
-   "score_delta": 8.5,
-   "forge_casts": 54
-  },
-  {
-   "name": "Karametra's Acolyte",
-   "rank_overall": 1604,
-   "rank_delta": 8202,
-   "score": 55.5,
-   "score_delta": 17.0,
-   "forge_casts": 92
-  },
-  {
-   "name": "Llanowar Visionary",
-   "rank_overall": 1963,
-   "rank_delta": 7504,
-   "score": 54.3,
-   "score_delta": 15.4,
-   "forge_casts": 85
-  },
-  {
-   "name": "Oviya, Automech Artisan",
-   "rank_overall": 6796,
-   "rank_delta": 7216,
-   "score": 43.0,
-   "score_delta": 8.2,
-   "forge_casts": 81
-  },
-  {
-   "name": "Primeval Herald",
-   "rank_overall": 6861,
-   "rank_delta": 7155,
-   "score": 42.9,
-   "score_delta": 8.1,
-   "forge_casts": 74
-  },
-  {
-   "name": "Fleetfeather Sandals",
-   "rank_overall": 6718,
-   "rank_delta": 6780,
-   "score": 43.2,
-   "score_delta": 8.0,
-   "forge_casts": 66
-  },
-  {
-   "name": "Brightglass Gearhulk",
-   "rank_overall": 3933,
-   "rank_delta": 6696,
-   "score": 49.1,
-   "score_delta": 11.5,
-   "forge_casts": 92
-  },
-  {
-   "name": "Helga, Skittish Seer",
-   "rank_overall": 2039,
-   "rank_delta": 6668,
-   "score": 54.1,
-   "score_delta": 14.2,
-   "forge_casts": 317
-  },
-  {
-   "name": "Generator Servant",
-   "rank_overall": 5920,
-   "rank_delta": 6225,
-   "score": 44.7,
-   "score_delta": 8.4,
-   "forge_casts": 8
-  },
-  {
-   "name": "Vorinclex // The Grand Evolution",
-   "rank_overall": 2808,
-   "rank_delta": 6029,
-   "score": 51.7,
-   "score_delta": 12.0,
-   "forge_casts": 93
-  },
-  {
-   "name": "Copperhorn Scout",
-   "rank_overall": 2852,
-   "rank_delta": 5937,
-   "score": 51.6,
-   "score_delta": 11.8,
-   "forge_casts": 138
-  },
-  {
-   "name": "Congregation at Dawn",
-   "rank_overall": 4839,
-   "rank_delta": 5912,
-   "score": 46.8,
-   "score_delta": 9.3,
-   "forge_casts": 62
-  },
-  {
-   "name": "Ouroboroid",
-   "rank_overall": 1576,
-   "rank_delta": 5866,
-   "score": 55.6,
-   "score_delta": 13.9,
-   "forge_casts": 67
-  },
-  {
-   "name": "The Earth King",
-   "rank_overall": 3737,
-   "rank_delta": 5721,
-   "score": 49.6,
-   "score_delta": 10.7,
-   "forge_casts": 73
-  },
-  {
-   "name": "Quest for Renewal",
-   "rank_overall": 3340,
-   "rank_delta": 5717,
-   "score": 50.6,
-   "score_delta": 11.2,
-   "forge_casts": 91
-  },
-  {
-   "name": "Garna, Bloodfist of Keld",
-   "rank_overall": 6485,
-   "rank_delta": 5647,
-   "score": 43.6,
-   "score_delta": 7.3,
-   "forge_casts": 89
-  },
-  {
-   "name": "Tyvar, the Pummeler",
-   "rank_overall": 1319,
-   "rank_delta": 5556,
-   "score": 56.8,
-   "score_delta": 14.1,
-   "forge_casts": 106
-  },
-  {
-   "name": "Animal Attendant",
-   "rank_overall": 2155,
-   "rank_delta": 5264,
-   "score": 53.8,
-   "score_delta": 12.0,
-   "forge_casts": 106
-  },
-  {
-   "name": "Tuktuk Rubblefort",
-   "rank_overall": 6288,
-   "rank_delta": 5178,
-   "score": 44.0,
-   "score_delta": 7.2,
-   "forge_casts": 59
-  },
-  {
-   "name": "Corridor Monitor",
-   "rank_overall": 3689,
-   "rank_delta": 5165,
-   "score": 49.8,
-   "score_delta": 10.1,
+   "score_delta": 3.4,
    "forge_casts": 60
   },
   {
-   "name": "Beza, the Bounding Spring",
-   "rank_overall": 3133,
-   "rank_delta": 5007,
-   "score": 51.1,
-   "score_delta": 10.4,
+   "name": "Slumbering Trudge",
+   "rank_overall": 7258,
+   "rank_delta": 3364,
+   "score": 42.5,
+   "score_delta": 4.8,
+   "forge_casts": 75
+  },
+  {
+   "name": "Skyknight Squire",
+   "rank_overall": 6617,
+   "rank_delta": 3362,
+   "score": 43.6,
+   "score_delta": 5.2,
    "forge_casts": 72
   },
   {
-   "name": "Vizier of the Menagerie",
-   "rank_overall": 7161,
-   "rank_delta": 4973,
-   "score": 42.4,
-   "score_delta": 6.1,
-   "forge_casts": 85
-  },
-  {
-   "name": "Lyla, Holographic Assistant",
-   "rank_overall": 3892,
-   "rank_delta": 4896,
-   "score": 49.2,
-   "score_delta": 9.4,
-   "forge_casts": 95
-  },
-  {
-   "name": "Keeper of Secrets",
-   "rank_overall": 7704,
-   "rank_delta": 4884,
-   "score": 41.5,
-   "score_delta": 5.6,
-   "forge_casts": 120
-  },
-  {
-   "name": "Dawntreader Elk",
-   "rank_overall": 3753,
-   "rank_delta": 4846,
-   "score": 49.6,
-   "score_delta": 9.5,
-   "forge_casts": 62
-  },
-  {
-   "name": "Fury of the Horde",
-   "rank_overall": 5363,
-   "rank_delta": 4823,
-   "score": 45.7,
-   "score_delta": 7.6,
-   "forge_casts": 109
-  },
-  {
-   "name": "Jiang Yanggu, Wildcrafter",
-   "rank_overall": 4275,
-   "rank_delta": 4791,
-   "score": 48.3,
-   "score_delta": 8.9,
-   "forge_casts": 65
-  },
-  {
-   "name": "Leyline of Abundance",
-   "rank_overall": 4572,
-   "rank_delta": 4717,
-   "score": 47.5,
-   "score_delta": 8.4,
-   "forge_casts": 53
-  },
-  {
-   "name": "Piggy Bank",
-   "rank_overall": 3692,
-   "rank_delta": 4693,
-   "score": 49.8,
-   "score_delta": 9.4,
-   "forge_casts": 72
-  },
-  {
-   "name": "Full Throttle",
-   "rank_overall": 13899,
-   "rank_delta": 4595,
-   "score": 34.9,
+   "name": "Hoarding Broodlord",
+   "rank_overall": 10214,
+   "rank_delta": 3302,
+   "score": 38.2,
    "score_delta": 3.0,
-   "forge_casts": 8
-  },
-  {
-   "name": "Servo Exhibition",
-   "rank_overall": 9476,
-   "rank_delta": 4574,
-   "score": 39.1,
-   "score_delta": 4.3,
-   "forge_casts": 69
-  },
-  {
-   "name": "Kiora, Behemoth Beckoner",
-   "rank_overall": 911,
-   "rank_delta": 4440,
-   "score": 59.2,
-   "score_delta": 13.8,
-   "forge_casts": 77
-  },
-  {
-   "name": "To Arms!",
-   "rank_overall": 890,
-   "rank_delta": 4436,
-   "score": 59.4,
-   "score_delta": 13.9,
-   "forge_casts": 65
-  },
-  {
-   "name": "Samut, Hazoret's Champion",
-   "rank_overall": 2121,
-   "rank_delta": 4343,
-   "score": 53.9,
-   "score_delta": 10.5,
-   "forge_casts": 77
-  },
-  {
-   "name": "Unseal the Necropolis",
-   "rank_overall": 9287,
-   "rank_delta": 4330,
-   "score": 39.3,
-   "score_delta": 4.2,
-   "forge_casts": 36
-  },
-  {
-   "name": "Daretti, Ingenious Iconoclast",
-   "rank_overall": 7430,
-   "rank_delta": 4164,
-   "score": 42.0,
-   "score_delta": 5.3,
-   "forge_casts": 72
-  },
-  {
-   "name": "Yasharn, Implacable Earth",
-   "rank_overall": 8464,
-   "rank_delta": 4133,
-   "score": 40.4,
-   "score_delta": 4.5,
-   "forge_casts": 0
+   "forge_casts": 79
   }
  ],
  "fallers": [
   {
-   "name": "Tergrid, God of Fright // Tergrid's Lantern",
-   "rank_overall": 10595,
-   "rank_delta": -7650,
-   "score": 37.7,
-   "score_delta": -13.7,
+   "name": "Halvar, God of Battle // Sword of the Realms",
+   "rank_overall": 13434,
+   "rank_delta": -10888,
+   "score": 35.3,
+   "score_delta": -17.2,
    "forge_casts": 0
   },
   {
-   "name": "Starfall Invocation",
-   "rank_overall": 12647,
-   "rank_delta": -3662,
-   "score": 35.9,
-   "score_delta": -3.6,
-   "forge_casts": 41
-  },
-  {
-   "name": "Bronzeplate Boar",
-   "rank_overall": 15269,
-   "rank_delta": -2135,
-   "score": 34.0,
-   "score_delta": -1.5,
-   "forge_casts": 71
-  },
-  {
-   "name": "Siege Behemoth",
-   "rank_overall": 17443,
-   "rank_delta": -1920,
-   "score": 32.6,
-   "score_delta": -1.2,
-   "forge_casts": 125
-  },
-  {
-   "name": "The Flood of Mars",
-   "rank_overall": 21584,
-   "rank_delta": -1678,
-   "score": 30.3,
-   "score_delta": -0.9,
-   "forge_casts": 50
-  },
-  {
-   "name": "Gavi, Nest Warden",
-   "rank_overall": 11861,
-   "rank_delta": -1635,
-   "score": 36.6,
-   "score_delta": -1.5,
-   "forge_casts": 334
-  },
-  {
-   "name": "Chance for Glory",
-   "rank_overall": 16450,
-   "rank_delta": -1574,
-   "score": 33.2,
-   "score_delta": -1.0,
-   "forge_casts": 144
-  },
-  {
-   "name": "The Beast, Deathless Prince",
-   "rank_overall": 13041,
-   "rank_delta": -1554,
-   "score": 35.6,
-   "score_delta": -1.2,
-   "forge_casts": 82
-  },
-  {
-   "name": "Dynaheir, Invoker Adept",
-   "rank_overall": 12366,
-   "rank_delta": -1480,
-   "score": 36.2,
-   "score_delta": -1.2,
-   "forge_casts": 158
-  },
-  {
-   "name": "Guardian Archon",
-   "rank_overall": 17856,
-   "rank_delta": -1477,
-   "score": 32.4,
-   "score_delta": -0.9,
-   "forge_casts": 79
-  },
-  {
-   "name": "Vislor Turlough",
-   "rank_overall": 16973,
-   "rank_delta": -1437,
-   "score": 32.9,
-   "score_delta": -0.9,
-   "forge_casts": 53
-  },
-  {
-   "name": "Sam Kirk, Xenoanthropologist",
-   "rank_overall": 12292,
-   "rank_delta": -1365,
-   "score": 36.3,
-   "score_delta": -1.1,
-   "forge_casts": 88
-  },
-  {
-   "name": "Mordor Trebuchet",
-   "rank_overall": 18736,
-   "rank_delta": -1281,
+   "name": "Demonic Lore",
+   "rank_overall": 18746,
+   "rank_delta": -5068,
    "score": 31.8,
-   "score_delta": -0.8,
-   "forge_casts": 47
+   "score_delta": -3.3,
+   "forge_casts": 42
   },
   {
-   "name": "Unesh, Criosphinx Sovereign",
-   "rank_overall": 8694,
-   "rank_delta": -1154,
-   "score": 40.1,
-   "score_delta": -1.5,
-   "forge_casts": 225
+   "name": "Disciple of Freyalise // Garden of Freyalise",
+   "rank_overall": 5507,
+   "rank_delta": -2741,
+   "score": 45.6,
+   "score_delta": -6.2,
+   "forge_casts": 0
   },
   {
-   "name": "Golgari Thug",
-   "rank_overall": 7499,
-   "rank_delta": -1151,
-   "score": 41.8,
-   "score_delta": -1.8,
-   "forge_casts": 85
+   "name": "Rose Tyler",
+   "rank_overall": 10759,
+   "rank_delta": -2648,
+   "score": 37.7,
+   "score_delta": -3.3,
+   "forge_casts": 362
   },
   {
-   "name": "Shepherd of Rot",
-   "rank_overall": 11323,
-   "rank_delta": -1138,
-   "score": 37.0,
-   "score_delta": -1.1,
-   "forge_casts": 122
-  },
-  {
-   "name": "Whirlwind",
-   "rank_overall": 11179,
-   "rank_delta": -1135,
-   "score": 37.2,
-   "score_delta": -1.1,
-   "forge_casts": 103
-  },
-  {
-   "name": "Team Avatar",
-   "rank_overall": 17739,
-   "rank_delta": -1133,
-   "score": 32.4,
-   "score_delta": -0.7,
-   "forge_casts": 149
-  },
-  {
-   "name": "Somberwald Beastmaster",
-   "rank_overall": 19340,
-   "rank_delta": -1117,
-   "score": 31.5,
-   "score_delta": -0.6,
-   "forge_casts": 59
-  },
-  {
-   "name": "The Valeyard",
-   "rank_overall": 16622,
-   "rank_delta": -1102,
-   "score": 33.1,
-   "score_delta": -0.7,
-   "forge_casts": 46
-  },
-  {
-   "name": "Crescendo of War",
-   "rank_overall": 21217,
-   "rank_delta": -1095,
-   "score": 30.5,
-   "score_delta": -0.6,
-   "forge_casts": 84
-  },
-  {
-   "name": "Hamza, Guardian of Arashin",
-   "rank_overall": 14901,
-   "rank_delta": -1052,
-   "score": 34.2,
-   "score_delta": -0.7,
-   "forge_casts": 53
-  },
-  {
-   "name": "Monoxa, Midway Manager",
-   "rank_overall": 14809,
-   "rank_delta": -1039,
-   "score": 34.3,
-   "score_delta": -0.7,
-   "forge_casts": 159
-  },
-  {
-   "name": "Gonti, Canny Acquisitor",
-   "rank_overall": 6712,
-   "rank_delta": -1025,
-   "score": 43.2,
-   "score_delta": -1.7,
-   "forge_casts": 288
-  },
-  {
-   "name": "Grindstone",
-   "rank_overall": 5967,
-   "rank_delta": -1014,
-   "score": 44.6,
-   "score_delta": -1.7,
-   "forge_casts": 283
-  },
-  {
-   "name": "Smaug, the Great Calamity // Spew Flame",
-   "rank_overall": 17181,
-   "rank_delta": -1010,
-   "score": 32.8,
-   "score_delta": -0.6,
-   "forge_casts": 195
-  },
-  {
-   "name": "Sunrise Sovereign",
-   "rank_overall": 10103,
-   "rank_delta": -1002,
-   "score": 38.3,
-   "score_delta": -1.1,
-   "forge_casts": 109
-  },
-  {
-   "name": "Punishing Punch",
-   "rank_overall": 10858,
-   "rank_delta": -995,
-   "score": 37.5,
-   "score_delta": -1.0,
-   "forge_casts": 90
-  },
-  {
-   "name": "Pawn of Ulamog",
-   "rank_overall": 3257,
-   "rank_delta": -985,
+   "name": "Witch Enchanter // Witch-Blessed Meadow",
+   "rank_overall": 3338,
+   "rank_delta": -1859,
    "score": 50.8,
-   "score_delta": -2.3,
-   "forge_casts": 225
+   "score_delta": -5.2,
+   "forge_casts": 0
   },
   {
-   "name": "Inspired Skypainter // Maestro's Gift",
-   "rank_overall": 15993,
-   "rank_delta": -953,
-   "score": 33.5,
-   "score_delta": -0.6,
-   "forge_casts": 89
+   "name": "Jadar, Ghoulcaller of Nephalia",
+   "rank_overall": 3969,
+   "rank_delta": -1856,
+   "score": 49.2,
+   "score_delta": -4.7,
+   "forge_casts": 205
   },
   {
-   "name": "Death in Heaven",
-   "rank_overall": 15996,
-   "rank_delta": -952,
-   "score": 33.5,
-   "score_delta": -0.6,
-   "forge_casts": 46
-  },
-  {
-   "name": "Shivan Oasis",
-   "rank_overall": 17912,
-   "rank_delta": -949,
-   "score": 32.3,
-   "score_delta": -0.6,
-   "forge_casts": 73
-  },
-  {
-   "name": "Resolute Veggiesaur",
-   "rank_overall": 8868,
-   "rank_delta": -942,
-   "score": 39.9,
-   "score_delta": -1.2,
-   "forge_casts": 253
-  },
-  {
-   "name": "Primeval Protector",
-   "rank_overall": 18213,
-   "rank_delta": -936,
-   "score": 32.1,
-   "score_delta": -0.6,
-   "forge_casts": 118
-  },
-  {
-   "name": "Martok, Hero of the Empire",
-   "rank_overall": 12044,
-   "rank_delta": -914,
-   "score": 36.5,
-   "score_delta": -0.7,
-   "forge_casts": 77
-  },
-  {
-   "name": "Squirrelanoids",
-   "rank_overall": 7817,
-   "rank_delta": -900,
-   "score": 41.4,
-   "score_delta": -1.3,
-   "forge_casts": 447
-  },
-  {
-   "name": "Orim's Thunder",
-   "rank_overall": 9869,
-   "rank_delta": -899,
-   "score": 38.6,
-   "score_delta": -1.0,
-   "forge_casts": 228
-  },
-  {
-   "name": "Peema Aether-Seer",
-   "rank_overall": 13188,
-   "rank_delta": -888,
-   "score": 35.5,
-   "score_delta": -0.7,
-   "forge_casts": 68
-  },
-  {
-   "name": "Skarrgan Hellkite",
-   "rank_overall": 12949,
-   "rank_delta": -886,
-   "score": 35.7,
-   "score_delta": -0.7,
-   "forge_casts": 63
-  },
-  {
-   "name": "Concerted Effort",
-   "rank_overall": 14792,
-   "rank_delta": -883,
-   "score": 34.3,
-   "score_delta": -0.6,
-   "forge_casts": 55
-  },
-  {
-   "name": "Cairn Wanderer",
-   "rank_overall": 11358,
-   "rank_delta": -880,
-   "score": 37.0,
+   "name": "Ajani Unyielding",
+   "rank_overall": 19523,
+   "rank_delta": -1456,
+   "score": 31.4,
    "score_delta": -0.8,
-   "forge_casts": 54
+   "forge_casts": 95
   },
   {
-   "name": "Kitesail Freebooter",
-   "rank_overall": 12371,
-   "rank_delta": -868,
-   "score": 36.2,
-   "score_delta": -0.6,
+   "name": "Solemn Doomguide",
+   "rank_overall": 13994,
+   "rank_delta": -1422,
+   "score": 34.9,
+   "score_delta": -1.1,
    "forge_casts": 70
   },
   {
-   "name": "Thelonite Hermit",
-   "rank_overall": 10354,
-   "rank_delta": -867,
-   "score": 38.0,
+   "name": "Priority Boarding",
+   "rank_overall": 10528,
+   "rank_delta": -1392,
+   "score": 37.9,
+   "score_delta": -1.6,
+   "forge_casts": 183
+  },
+  {
+   "name": "Whirlwing Stormbrood // Dynamic Soar",
+   "rank_overall": 21949,
+   "rank_delta": -1297,
+   "score": 30.0,
+   "score_delta": -0.8,
+   "forge_casts": 83
+  },
+  {
+   "name": "Deep-Sea Kraken",
+   "rank_overall": 16483,
+   "rank_delta": -1265,
+   "score": 33.2,
+   "score_delta": -0.8,
+   "forge_casts": 79
+  },
+  {
+   "name": "Deathleaper, Terror Weapon",
+   "rank_overall": 15583,
+   "rank_delta": -1223,
+   "score": 33.8,
+   "score_delta": -0.8,
+   "forge_casts": 78
+  },
+  {
+   "name": "Angelic Guardian",
+   "rank_overall": 9773,
+   "rank_delta": -1213,
+   "score": 38.8,
+   "score_delta": -1.5,
+   "forge_casts": 117
+  },
+  {
+   "name": "Grilka, Widowed Warrior",
+   "rank_overall": 11992,
+   "rank_delta": -1207,
+   "score": 36.6,
+   "score_delta": -1.0,
+   "forge_casts": 88
+  },
+  {
+   "name": "Youthful Knight",
+   "rank_overall": 15221,
+   "rank_delta": -1188,
+   "score": 34.1,
+   "score_delta": -0.8,
+   "forge_casts": 69
+  },
+  {
+   "name": "Slipstream Eel",
+   "rank_overall": 12586,
+   "rank_delta": -1184,
+   "score": 36.1,
    "score_delta": -0.9,
-   "forge_casts": 191
+   "forge_casts": 103
   },
   {
-   "name": "Henchbots",
-   "rank_overall": 12398,
-   "rank_delta": -865,
-   "score": 36.2,
-   "score_delta": -0.6,
-   "forge_casts": 51
+   "name": "Phyrexian Ingester",
+   "rank_overall": 14005,
+   "rank_delta": -1183,
+   "score": 34.9,
+   "score_delta": -0.9,
+   "forge_casts": 62
   },
   {
-   "name": "Hunting Triad",
-   "rank_overall": 12253,
-   "rank_delta": -858,
-   "score": 36.3,
-   "score_delta": -0.6,
-   "forge_casts": 102
+   "name": "Qasali Pridemage",
+   "rank_overall": 5033,
+   "rank_delta": -1170,
+   "score": 46.6,
+   "score_delta": -2.7,
+   "forge_casts": 173
   },
   {
-   "name": "Dingus Egg",
-   "rank_overall": 12250,
-   "rank_delta": -857,
-   "score": 36.3,
-   "score_delta": -0.6,
-   "forge_casts": 100
+   "name": "Decanter of Endless Water",
+   "rank_overall": 3586,
+   "rank_delta": -1170,
+   "score": 50.2,
+   "score_delta": -2.6,
+   "forge_casts": 122
   },
   {
-   "name": "Sentry Bot",
-   "rank_overall": 12223,
-   "rank_delta": -854,
-   "score": 36.3,
-   "score_delta": -0.6,
-   "forge_casts": 179
+   "name": "Eccentric Farmer",
+   "rank_overall": 13859,
+   "rank_delta": -1162,
+   "score": 35.0,
+   "score_delta": -0.9,
+   "forge_casts": 59
   },
   {
-   "name": "Baeloth Barrityl, Entertainer",
-   "rank_overall": 7836,
-   "rank_delta": -845,
-   "score": 41.3,
-   "score_delta": -1.2,
+   "name": "Bond of Discipline",
+   "rank_overall": 14941,
+   "rank_delta": -1158,
+   "score": 34.2,
+   "score_delta": -0.8,
+   "forge_casts": 44
+  },
+  {
+   "name": "Dragon Whelp",
+   "rank_overall": 16108,
+   "rank_delta": -1126,
+   "score": 33.5,
+   "score_delta": -0.7,
+   "forge_casts": 104
+  },
+  {
+   "name": "Syndic of Tithes",
+   "rank_overall": 10187,
+   "rank_delta": -1110,
+   "score": 38.3,
+   "score_delta": -1.3,
    "forge_casts": 72
   },
   {
-   "name": "Maze Sentinel",
-   "rank_overall": 5892,
-   "rank_delta": -836,
-   "score": 44.8,
-   "score_delta": -1.3,
-   "forge_casts": 300
+   "name": "Mutalith Vortex Beast",
+   "rank_overall": 18550,
+   "rank_delta": -1101,
+   "score": 31.9,
+   "score_delta": -0.7,
+   "forge_casts": 59
   },
   {
-   "name": "Mr. Foxglove",
-   "rank_overall": 6557,
-   "rank_delta": -834,
-   "score": 43.5,
-   "score_delta": -1.3,
-   "forge_casts": 180
+   "name": "Deathbringer Regent",
+   "rank_overall": 10923,
+   "rank_delta": -1085,
+   "score": 37.5,
+   "score_delta": -1.1,
+   "forge_casts": 203
+  },
+  {
+   "name": "Quakestrider Ceratops",
+   "rank_overall": 11495,
+   "rank_delta": -1050,
+   "score": 36.9,
+   "score_delta": -1.0,
+   "forge_casts": 75
+  },
+  {
+   "name": "Frontier Siege",
+   "rank_overall": 6607,
+   "rank_delta": -1048,
+   "score": 43.6,
+   "score_delta": -1.7,
+   "forge_casts": 171
+  },
+  {
+   "name": "Witch Hunt",
+   "rank_overall": 22648,
+   "rank_delta": -1034,
+   "score": 29.5,
+   "score_delta": -0.8,
+   "forge_casts": 57
+  },
+  {
+   "name": "Trynn, Champion of Freedom",
+   "rank_overall": 13747,
+   "rank_delta": -1020,
+   "score": 35.1,
+   "score_delta": -0.8,
+   "forge_casts": 94
+  },
+  {
+   "name": "Giant Space Amoeba",
+   "rank_overall": 10588,
+   "rank_delta": -1011,
+   "score": 37.9,
+   "score_delta": -1.1,
+   "forge_casts": 92
+  },
+  {
+   "name": "Crosis, the Purger",
+   "rank_overall": 18769,
+   "rank_delta": -1002,
+   "score": 31.8,
+   "score_delta": -0.6,
+   "forge_casts": 57
+  },
+  {
+   "name": "Vegetation Abomination",
+   "rank_overall": 10569,
+   "rank_delta": -1000,
+   "score": 37.9,
+   "score_delta": -1.1,
+   "forge_casts": 222
+  },
+  {
+   "name": "Skull Storm",
+   "rank_overall": 20336,
+   "rank_delta": -998,
+   "score": 31.0,
+   "score_delta": -0.5,
+   "forge_casts": 58
+  },
+  {
+   "name": "Wrecking Ball",
+   "rank_overall": 12687,
+   "rank_delta": -993,
+   "score": 36.0,
+   "score_delta": -0.7,
+   "forge_casts": 152
+  },
+  {
+   "name": "Compleated Huntmaster",
+   "rank_overall": 12626,
+   "rank_delta": -975,
+   "score": 36.0,
+   "score_delta": -0.7,
+   "forge_casts": 76
+  },
+  {
+   "name": "Leveler",
+   "rank_overall": 16331,
+   "rank_delta": -974,
+   "score": 33.3,
+   "score_delta": -0.6,
+   "forge_casts": 482
+  },
+  {
+   "name": "Sigiled Starfish",
+   "rank_overall": 12393,
+   "rank_delta": -966,
+   "score": 36.2,
+   "score_delta": -0.7,
+   "forge_casts": 97
+  },
+  {
+   "name": "Havengul Runebinder",
+   "rank_overall": 15788,
+   "rank_delta": -960,
+   "score": 33.7,
+   "score_delta": -0.6,
+   "forge_casts": 46
+  },
+  {
+   "name": "Finale of Glory",
+   "rank_overall": 2831,
+   "rank_delta": -958,
+   "score": 51.9,
+   "score_delta": -2.7,
+   "forge_casts": 104
+  },
+  {
+   "name": "Vislor Turlough",
+   "rank_overall": 17926,
+   "rank_delta": -953,
+   "score": 32.3,
+   "score_delta": -0.6,
+   "forge_casts": 57
+  },
+  {
+   "name": "Oracle's Vault",
+   "rank_overall": 23580,
+   "rank_delta": -952,
+   "score": 28.8,
+   "score_delta": -0.7,
+   "forge_casts": 54
+  },
+  {
+   "name": "Kurn, Son of Mogh",
+   "rank_overall": 10026,
+   "rank_delta": -941,
+   "score": 38.5,
+   "score_delta": -1.1,
+   "forge_casts": 76
+  },
+  {
+   "name": "Whtz, the Bibliophile",
+   "rank_overall": 4267,
+   "rank_delta": -939,
+   "score": 48.6,
+   "score_delta": -2.1,
+   "forge_casts": 1357
+  },
+  {
+   "name": "Knight Rampager",
+   "rank_overall": 12213,
+   "rank_delta": -935,
+   "score": 36.4,
+   "score_delta": -0.7,
+   "forge_casts": 75
+  },
+  {
+   "name": "Death's Presence",
+   "rank_overall": 10501,
+   "rank_delta": -905,
+   "score": 37.9,
+   "score_delta": -1.0,
+   "forge_casts": 88
+  },
+  {
+   "name": "Sphinx of Magosi",
+   "rank_overall": 8516,
+   "rank_delta": -892,
+   "score": 40.5,
+   "score_delta": -1.2,
+   "forge_casts": 93
+  },
+  {
+   "name": "Whirlermaker",
+   "rank_overall": 11569,
+   "rank_delta": -891,
+   "score": 36.9,
+   "score_delta": -0.8,
+   "forge_casts": 134
+  },
+  {
+   "name": "Mace of the Valiant",
+   "rank_overall": 9287,
+   "rank_delta": -876,
+   "score": 39.4,
+   "score_delta": -1.1,
+   "forge_casts": 69
+  },
+  {
+   "name": "Goblin Racketeer",
+   "rank_overall": 5932,
+   "rank_delta": -872,
+   "score": 44.9,
+   "score_delta": -1.5,
+   "forge_casts": 501
+  },
+  {
+   "name": "Celestial Crusader",
+   "rank_overall": 14574,
+   "rank_delta": -868,
+   "score": 34.5,
+   "score_delta": -0.6,
+   "forge_casts": 68
   }
  ]
 }
