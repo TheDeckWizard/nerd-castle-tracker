@@ -1,7 +1,7 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Nerd Castle - On the Move</title><link rel="icon" href="../nerd_castle_icon.png"><link rel="stylesheet" href="../analytics/style.css"><link rel="stylesheet" href="../analytics/style-analytics.css"></head>
 <body><header><div class="brand"><img class="logo" src="../nerd_castle_icon.png" width="40" height="40" alt="Nerd Castle"><div class="brand-txt"><h1>On the Move</h1><p class="tagline">The Deck Wizard · Private Tracker</p><small id="upd">Loading...</small></div></div>
-<nav><a href="../">Decks</a><a href="../#testing-status">Testing Status</a><a href="../analytics/">Card analytics</a><a href="../card-rankings/">Card Rankings</a><a href="../on-the-move/" class="on">On the Move</a><a href="../news/">News of the Realm</a><a href="../#deckbuilder">Deck builder</a></nav></header>
+<nav><a href="../">Decks</a><a href="../#testing-status">Testing Status</a><a href="../analytics/">Card analytics</a><a href="../card-rankings/">Card Rankings</a><a href="../on-the-move/" class="on">On the Move</a><a href="../news/">News of the Realm</a><a href="../#deckbuilder">Deck builder</a><a href="../card-interactions/">Card Interactions</a></nav></header>
 <main><div id="totals" class="hero-ana"></div>
 <div class="dims" id="otm-tabs"><button class="on" data-t="f150">First 150 Games Progress</button><button data-t="hot">Hot Decks</button><button data-t="prices">Drastic Price Changes</button><button data-t="newc">New Cards Being Tested (7d)</button><button data-t="newd">New &amp; Changed Decks</button><button data-t="nct">New Cards to Test</button></div>
 <div id="otm-body"></div></main>
@@ -41,4 +41,5 @@ fetch("data.json").then(r=>r.json()).then(d=>{
   }
   document.getElementById("otm-tabs").addEventListener("click",e=>{var b=e.target.closest("button[data-t]");if(!b)return;document.querySelectorAll("#otm-tabs button").forEach(x=>x.classList.toggle("on",x===b));show(b.dataset.t);});
   show("f150");
-});</script></body></html>
+});</script><script src="../nc-persist.js" defer></script>
+</body></html>
