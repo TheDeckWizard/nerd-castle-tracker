@@ -3,6 +3,18 @@
 "use strict";
 var D=null, DET=null, SUBS=null, ROWS=[], IX={}, DICTS={}, BYNAME={};
 var PAGE=100, state={page:0, sort:"rank_overall", dir:1};
+var ORACLE=null, ORACLE_LOADING=false;
+function ensureOracle(){
+  if(ORACLE||ORACLE_LOADING) return;
+  ORACLE_LOADING=true;
+  loadGz("oracle_index.json.gz").then(function(d){
+    var src=(d&&d.oracle)||{};
+    ORACLE={};
+    Object.keys(src).forEach(function(n){ ORACLE[n]=String(src[n]||"").toLowerCase(); });
+    ORACLE_LOADING=false;
+    if($("f-oracle") && ($("f-oracle").value||"").trim()) draw();
+  }).catch(function(){ ORACLE_LOADING=false; ORACLE={}; });
+}
 var F={};
 var LS_KEY="nc_card_rankings_deck_v1";
 var deck=loadDeck();
@@ -71,6 +83,7 @@ function renderList(){
   '<div class="hero-ana"><div><h2>Every Commander-legal card, ranked</h2><p class="muted">'+fmt(D.total_cards,0)+' cards · '+fmt(D.tested_cards,0)+' Forge-tested · '+fmt(D.untested_cards,0)+' untested · snapshot '+esc(D.snapshot_date)+' · rules '+esc(D.rules_version)+'. Score blends EDHREC, role and mana-efficiency priors with Forge baseline results (Forge weighs at most 45%). Click any card name to open its Nerd Castle card page.</p></div></div>'+
   '<div class="cr-filters">'+
    '<fieldset><legend>Card name</legend><input type="search" id="f-name" placeholder="Search card name"></fieldset>'+
+   '<fieldset><legend>Oracle Text</legend><input type="search" id="f-oracle" placeholder="Words or phrase in rules text"></fieldset>'+
    '<fieldset><legend>Card type (any)</legend>'+chipGroup("f-type", ff.types||DICTS.types)+'<label style="font-size:12px"><input type="checkbox" id="f-primary"> primary type only</label></fieldset>'+
    '<fieldset><legend>Supertype</legend>'+chipGroup("f-super", DICTS.supertypes)+'</fieldset>'+
    '<fieldset><legend>Subtype</legend><input type="text" id="f-subq" placeholder="Filter subtype list"><div class="chips scrollchips" id="f-sub"></div></fieldset>'+
@@ -120,6 +133,8 @@ function num(id){ var v=$(id) && $(id).value; return v===""||v==null ? null : +v
 
 function applyFilters(){
   var name=($("f-name").value||"").trim().toLowerCase();
+  var oracleQ=($("f-oracle")&&$("f-oracle").value||"").trim().toLowerCase();
+  if(oracleQ && !ORACLE){ ensureOracle(); }
   var types=checked("f-type"), primary=$("f-primary").checked, supers=checked("f-super"), subs=checked("f-sub");
   var cols=checked("f-col"), colmode=$("f-colmode").value, multi=$("f-multi").checked;
   var ci=checked("f-ci"), cion=$("f-cion").checked || ci.length>0;
@@ -132,6 +147,11 @@ function applyFilters(){
   var lc=$("f-landcat").value, la=$("f-landavoid").value;
   return ROWS.filter(function(o){
     if(name && o.name.toLowerCase().indexOf(name)<0) return false;
+    if(oracleQ){
+      if(!ORACLE) return false;
+      var ot=ORACLE[o.name]||"";
+      if(ot.indexOf(oracleQ)<0) return false;
+    }
     if(types.length){
       if(primary){ if(types.indexOf(o.pt)<0) return false; }
       else if(!types.some(function(t){ return o.typeList.indexOf(t)>=0; })) return false;
@@ -377,6 +397,20 @@ async function boot(){
     $("main").innerHTML='<p class="warn">Could not load card rankings: '+esc(e.message)+'</p>';
   }
 }
+window.NC_PAGE_STATE={
+  save:function(){ return {sort:state.sort, dir:state.dir, page:state.page}; },
+  restore:function(extra){
+    if(!extra) return;
+    if(extra.sort) state.sort=extra.sort;
+    if(extra.dir) state.dir=extra.dir;
+    if(typeof extra.page==="number") state.page=extra.page;
+  },
+  clear:function(){
+    deck={cards:{},commander:null};
+    try{ localStorage.removeItem(LS_KEY); }catch(e){}
+    state.page=0; state.sort="rank_overall"; state.dir=1;
+  }
+};
 window.NC_CR = { get rows(){return ROWS;}, manaboxText: manaboxText, scryUrl: scryUrl, clientSubs: clientSubs, deck: function(){return deck;} };
 boot();
 })();

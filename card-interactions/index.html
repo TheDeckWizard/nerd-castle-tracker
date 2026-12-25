@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nerd Castle - Card Interactions</title>
+<link rel="icon" href="../nerd_castle_icon.png">
+<link rel="stylesheet" href="../analytics/style.css">
+<link rel="stylesheet" href="../analytics/style-analytics.css">
+<style>
+.ci-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
+.ci-card{border:1px solid #30363d;border-radius:8px;padding:10px;background:#0d1117}
+.ci-card h3{margin-top:0}
+#ci-results button, #ci-marked button, .ci-actions button{background:#21262d;color:#e6edf3;border:1px solid #30363d;border-radius:6px;padding:4px 8px;cursor:pointer;margin:2px}
+.ci-hit{display:flex;justify-content:space-between;gap:8px;padding:3px 0;border-bottom:1px solid #21262d}
+.oracle{white-space:pre-wrap;font-size:13px;color:#c9d1d9}
+#ci-video{width:100%;max-height:280px;background:#000;border-radius:8px}
+.muted{color:#9fb0c8}
+input[type=search], textarea{width:100%;box-sizing:border-box;background:#0d1117;color:#e6edf3;border:1px solid #30363d;border-radius:6px;padding:6px}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <img class="logo" src="../nerd_castle_icon.png" width="40" height="40" alt="Nerd Castle">
+    <div class="brand-txt"><h1>Card Interactions</h1><p class="tagline">The Deck Wizard · Private Tracker</p><small id="upd">Loading…</small></div>
+  </div>
+  <nav>
+    <a href="../">Decks</a>
+    <a href="../#testing-status">Testing Status</a>
+    <a href="../analytics/">Card analytics</a>
+    <a href="../card-rankings/">Card Rankings</a>
+    <a href="../on-the-move/">On the Move</a>
+    <a href="../news/">News of the Realm</a>
+    <a href="../#deckbuilder">Deck builder</a>
+  <a href="../card-interactions/" class="on">Card Interactions</a></nav>
+</header>
+<main id="main">
+  <p class="muted">Search cards, mark several, and see how they interact on the battlefield from rules text, keywords, and locally cached Commander Spellbook combos. Follow-up questions open a Google search in a new tab.</p>
+  <div class="ci-grid">
+    <section class="ci-card">
+      <h3>Find cards</h3>
+      <input type="search" id="ci-q" placeholder="Search card name" autocomplete="off">
+      <div id="ci-results"></div>
+      <div class="ci-actions">
+        <button type="button" id="ci-cam">Scan a card with the camera</button>
+        <button type="button" id="ci-stop" hidden>Stop camera</button>
+      </div>
+      <div id="nc-scan" hidden>
+        <video id="ci-video" playsinline muted></video>
+        <p><button type="button" id="ci-shot">Read card name</button></p>
+        <canvas id="ci-canvas" hidden></canvas>
+        <div id="ci-scan-status" class="muted"></div>
+        <div id="ci-confirm"></div>
+      </div>
+    </section>
+    <section class="ci-card">
+      <h3>Marked cards</h3>
+      <div id="ci-marked"><p class="muted">No cards marked yet.</p></div>
+    </section>
+  </div>
+  <section class="ci-card" style="margin-top:12px">
+    <h3>Battlefield interactions</h3>
+    <div id="ci-inter"><p class="muted">Mark two or more cards to compare them.</p></div>
+  </section>
+  <section class="ci-card" style="margin-top:12px">
+    <h3>Follow-up question</h3>
+    <p class="muted">Ask about board state, casting order, or anything else. This opens a standard Google search, including AI results, in a new tab. Nothing is sent to a paid API.</p>
+    <textarea id="ci-follow" rows="3" placeholder="Example: If these are already on the battlefield and I cast the next one, what happens?"></textarea>
+    <p><button type="button" id="ci-google">Search Google</button></p>
+  </section>
+</main>
+<footer class="site-foot"><img class="logo sm" src="../nerd_castle_icon.png" width="28" height="28" alt=""><div><b>Nerd Castle</b> · Card Interactions (Private Tracker)</div></footer>
+<script src="card-interactions.js"></script>
+<script src="../nc-persist.js" defer></script>
+</body>
+</html>
