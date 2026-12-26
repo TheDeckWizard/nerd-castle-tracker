@@ -1,5 +1,5 @@
 // Possible modification of: Auntie Ool, Cursewretch (My Active Decks)
-// Test key: A_a02_B3@i026   generated 2026-12-26T01:50:21-0500
+// Test key: A_a02_B3@i026   generated 2026-12-26T02:12:10-0500
 // Bracket 3 copy vs your list: in sheoldred, whispering one, darksteel angel; out sol ring, contagion clasp
 // Accepted swap: OUT Morbid Opportunist / IN Selvala, Heart of the Wilds  (+7.4 pts over A_a02_B3, 95% CI +1.7 to +13.1, 282 games)
 // Status: done  pass 2  candidates tested 52
