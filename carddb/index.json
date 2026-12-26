@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-26T09:06:39-0500",
+ "ts": "2026-12-26T09:30:57-0500",
  "source": "existing",
  "cards": 35895,
  "owned_nonzero": 6462,
- "in_decks": 6556,
+ "in_decks": 6580,
  "tested": 10041,
  "shard_size": 500,
  "shards": [
