@@ -1,10 +1,10 @@
 {
- "ts": "2027-01-01T04:45:54-0500",
+ "ts": "2027-01-01T05:16:52-0500",
  "source": "downloaded",
  "cards": 35895,
  "owned_nonzero": 6462,
  "in_decks": 9257,
- "tested": 12275,
+ "tested": 11910,
  "shard_size": 500,
  "shards": [
   {
